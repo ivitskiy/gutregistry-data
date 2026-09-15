@@ -1,0 +1,180 @@
+{
+  "author": {
+    "credential": "PhD in Mathematical Modeling",
+    "name": "Igor Ivitskiy"
+  },
+  "cohort_manifest_sha256": "d715db05b6711320e6aa134029af16e6c43b07cbdd98ffbf7e63e4db2b5f121e",
+  "counts": {
+    "formulation_n": 3279,
+    "label_n": 13330,
+    "sku_n": 12127
+  },
+  "effective_weights": {
+    "A1": 0.2496227130555789,
+    "A2": 0.640418048760888
+  },
+  "filter_counts": {
+    "after_identity": 3279,
+    "after_potency": 3279,
+    "after_quantity": 3279,
+    "before": 13330
+  },
+  "formula": {
+    "A1": {
+      "identity_ladder": {
+        "deposit_or_unii": 1.0,
+        "species_or_t4": 0.0,
+        "unique_commercial_code": 0.7
+      },
+      "potency_ladder": {
+        "at_manufacture": 0.4,
+        "through_expiry": 1.0,
+        "unstated": 0.0
+      },
+      "version_ladder": {
+        "light_first_snapshot": 0.5,
+        "linked_or_full_first_snapshot": 1.0
+      },
+      "weights": {
+        "identity": 0.35,
+        "potency_basis": 0.25,
+        "quantity_disclosure": 0.25,
+        "version_traceability": 0.15
+      }
+    },
+    "evidence_amount": {
+      "cohort_log_cap": 1000.0,
+      "direction_included": false,
+      "family_log_cap": 10.0,
+      "unknown_cohort_policy": "family_component_only"
+    },
+    "gis": {
+      "capped_range": [
+        0.0,
+        100.0
+      ],
+      "cohort_weights": {
+        "dtc_microbiome_test": {
+          "A1": 0.3,
+          "A2": 0.25,
+          "A3": 0.45
+        },
+        "probiotic_sku": {
+          "A1": 0.45,
+          "A2": 0.55
+        }
+      },
+      "normalizations": [
+        "capped",
+        "min_max"
+      ],
+      "primary_aggregation": "arithmetic",
+      "sensitivity_aggregation": "geometric",
+      "tie_policy": "competition_rank_then_entity_id"
+    }
+  },
+  "formula_version": "gis_v1",
+  "generated_at": "2026-09-15T00:00:00Z",
+  "joint_table": [
+    {
+      "count": 53,
+      "identity": "resolved",
+      "potency": "at_manufacture",
+      "quantity": "disclosed"
+    },
+    {
+      "count": 131,
+      "identity": "resolved",
+      "potency": "through_expiry",
+      "quantity": "disclosed"
+    },
+    {
+      "count": 157,
+      "identity": "resolved",
+      "potency": "unstated",
+      "quantity": "disclosed"
+    },
+    {
+      "count": 86,
+      "identity": "resolved",
+      "potency": "at_manufacture",
+      "quantity": "not_disclosed"
+    },
+    {
+      "count": 259,
+      "identity": "resolved",
+      "potency": "through_expiry",
+      "quantity": "not_disclosed"
+    },
+    {
+      "count": 265,
+      "identity": "resolved",
+      "potency": "unstated",
+      "quantity": "not_disclosed"
+    },
+    {
+      "count": 277,
+      "identity": "unresolved",
+      "potency": "at_manufacture",
+      "quantity": "disclosed"
+    },
+    {
+      "count": 114,
+      "identity": "unresolved",
+      "potency": "through_expiry",
+      "quantity": "disclosed"
+    },
+    {
+      "count": 418,
+      "identity": "unresolved",
+      "potency": "unstated",
+      "quantity": "disclosed"
+    },
+    {
+      "count": 385,
+      "identity": "unresolved",
+      "potency": "at_manufacture",
+      "quantity": "not_disclosed"
+    },
+    {
+      "count": 318,
+      "identity": "unresolved",
+      "potency": "through_expiry",
+      "quantity": "not_disclosed"
+    },
+    {
+      "count": 816,
+      "identity": "unresolved",
+      "potency": "unstated",
+      "quantity": "not_disclosed"
+    }
+  ],
+  "mc": {
+    "draws": 10000,
+    "parser_error_rates": {
+      "cfu": 0.055,
+      "designation": 0.02,
+      "potency_basis": 0.035
+    },
+    "rank_display": {
+      "neighbour_pair_stability_min": 0.9,
+      "quartile_count": 4,
+      "top_quartile_probability_min": 0.8
+    },
+    "seed": 790907,
+    "sobol_bins": 20,
+    "t3_flip_probability": 0.3,
+    "weight_multiplier": [
+      0.8,
+      1.2
+    ]
+  },
+  "parser_accuracy_percent": {
+    "cfu_basis": 96.5,
+    "cfu_per_serving": 94.5,
+    "collection_id": 99.0,
+    "designation": 98.0
+  },
+  "publisher": "Elanvale Ltd",
+  "source_sha256": "c061a4e442db3698b5bf18f761a1cc552fe81085d308f2098dbae4af860541c5"
+}

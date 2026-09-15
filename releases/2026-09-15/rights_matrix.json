@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-09-07T00:00:00Z",
+  "licensed_export": {
+    "allowed_files": [
+      "synonyms.csv",
+      "label_version_edges.csv",
+      "organism_rows.csv"
+    ],
+    "allowed_source_types": [
+      "NIH_DSLD",
+      "corpus_observed",
+      "publication",
+      "GRAS/USP/publication",
+      "StrainInfo",
+      "UNII_GSRS",
+      "LPSN"
+    ],
+    "field_level_diff": {
+      "free": [
+        "normalized DSLD cells",
+        "current synonyms"
+      ],
+      "licensed": [
+        "version DAG edges",
+        "conflict groups",
+        "observation history",
+        "between-release updates",
+        "hosted API service levels"
+      ]
+    },
+    "forbidden_fields": [
+      "review_text",
+      "snippet",
+      "author_hash",
+      "post_id",
+      "post_url",
+      "outcome_share",
+      "raw_share",
+      "shrunk_estimate",
+      "lower_bound"
+    ]
+  },
+  "schema_version": "1.1",
+  "sources": {
+    "Amazon_API": {
+      "allowed_use": "not used in this release",
+      "delete": true,
+      "derive": false,
+      "display": "display_only_if_available",
+      "ingest": false,
+      "monetize": false,
+      "redistribute": false,
+      "retain": false,
+      "retention_limit": "24 hours"
+    },
+    "DataForSEO": {
+      "allowed_use": "display and internal derivation subject to provider terms",
+      "delete": true,
+      "derive": true,
+      "display": true,
+      "ingest": true,
+      "monetize": false,
+      "redistribute": false,
+      "retain": true,
+      "retention_limit": "provider contract"
+    },
+    "NIH_DSLD": {
+      "allowed_use": "CC0 source records and derived fields",
+      "delete": false,
+      "derive": true,
+      "display": true,
+      "ingest": true,
+      "monetize": true,
+      "redistribute": true,
+      "retain": true,
+      "retention_limit": null
+    },
+    "PubMed": {
+      "allowed_use": "bibliographic metadata and derived counts",
+      "delete": false,
+      "derive": true,
+      "display": true,
+      "ingest": true,
+      "monetize": true,
+      "redistribute": true,
+      "retain": true,
+      "retention_limit": null
+    },
+    "Reddit": {
+      "allowed_use": "aggregate panels only; no author or post linkage export",
+      "delete": true,
+      "derive": true,
+      "display": "aggregates_only",
+      "ingest": true,
+      "monetize": false,
+      "redistribute": false,
+      "retain": true,
+      "retention_limit": "source policy"
+    },
+    "Trustpilot": {
+      "allowed_use": "aggregate panels only",
+      "delete": true,
+      "derive": true,
+      "display": "aggregates_only",
+      "ingest": true,
+      "monetize": false,
+      "redistribute": false,
+      "retain": true,
+      "retention_limit": "source policy"
+    },
+    "UCSD_Reviews_2023": {
+      "allowed_use": "aggregate panels only",
+      "delete": true,
+      "derive": true,
+      "display": "aggregates_only",
+      "ingest": true,
+      "monetize": false,
+      "redistribute": false,
+      "retain": true,
+      "retention_limit": "dataset terms"
+    }
+  }
+}
