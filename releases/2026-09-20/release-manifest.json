@@ -1,6 +1,6 @@
 {
   "archive_pattern": "../2026-09-20-builds/build-{build_no:04d}/",
-  "build_no": 7,
+  "build_no": 15,
   "builds": [
     {
       "build_no": 1,
@@ -1929,41 +1929,2345 @@
       "generated_at": "2026-09-20T00:00:00Z",
       "page_count": 3161,
       "source_sha256": "cc6fe0a27599b49eaf19465396d34f38e3d88b943d80c294c41431f2bb3ae686"
+    },
+    {
+      "build_no": 8,
+      "files": {
+        "atoms.json": {
+          "rows": null,
+          "sha256": "14dcfe3aaeb261417a8d5b11dcd90dbe36bafedc452ddaaf5da95409a7c926c9"
+        },
+        "brand_index.csv": {
+          "rows": 1779,
+          "sha256": "5215111367db2f6f0514f2d046a5a43a430df732778001a818d1d6d2ab3e617f"
+        },
+        "canary.json": {
+          "rows": null,
+          "sha256": "fc37e05630d077629a3f43973a5084d71a0518295469c458f8b8301929f274b3"
+        },
+        "claims.csv": {
+          "rows": 15442,
+          "sha256": "09b48185fa5abf8770384a8f9605d5bded3a9443c85127720385dc8305e963f9"
+        },
+        "cohort_manifest.json": {
+          "rows": null,
+          "sha256": "d254b995c27b0cfd6846d7e0b6955981fbf5dfafa08fb8a4ed7808f7e3daeb5d"
+        },
+        "composite.csv": {
+          "rows": 13330,
+          "sha256": "aad5860a121b33e3147a3b0cc31f46cadccc2a1eb1e5d1b4e52b07eea4e9f14d"
+        },
+        "data-dictionary.json": {
+          "rows": null,
+          "sha256": "6638523c4809700eb77abd6fae2ddeec97cdc0821b6d63955e702bedfee73a7b"
+        },
+        "entities.csv": {
+          "rows": 17057,
+          "sha256": "e18a1d514c879c265a118baa5743d37602c63fb846c376834a415dcc58def5c0"
+        },
+        "evidence-changes.json": {
+          "rows": null,
+          "sha256": "8d8764dffec7cfaa2b8cc5d0eea8c440e197a435e1a2fd1681447f42c3d2064c"
+        },
+        "evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "0868bf0b30c30d45ac9700c922848b02f5352cf0b39de8f8275af7aa349c3761"
+        },
+        "go-links.json": {
+          "rows": null,
+          "sha256": "4c1f4f821944ccde3fa702ab792f532bad1298db42002ddda72a8a62ef890e87"
+        },
+        "identity-merges.json": {
+          "rows": null,
+          "sha256": "bb3075b66f0f9c69002f444b398474794c604a972115138fcdc2d1d394c5a330"
+        },
+        "label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "6f4b520c6d43137648afaf2dcca1a5e750c20a7daf59e2df5fb98b1786fe99c8"
+        },
+        "label_versions.csv": {
+          "rows": 17014,
+          "sha256": "3f44c57081415392d8bf5b5b52a95fee349135c9942f3a02b18decb7ba1ca7c3"
+        },
+        "licensed/label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "6f4b520c6d43137648afaf2dcca1a5e750c20a7daf59e2df5fb98b1786fe99c8"
+        },
+        "licensed/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "d26986a227da012a0efd8b93373b0a614be3139eff771e8e5534ca5bb09bd42f"
+        },
+        "licensed/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "d3c9f6b0f1468d7c50e1e05368b638eea694a5526cb96576be4830d901279062"
+        },
+        "measurand_catalog.json": {
+          "rows": null,
+          "sha256": "4387750ed8f20dc09dca07433112ed99d9f049bafeb18e92c4bae3616eeaa209"
+        },
+        "measurements.csv": {
+          "rows": 11,
+          "sha256": "32798dbb071b008b1590de5337663c50066abd67728cbfa470892793b1d353ce"
+        },
+        "methodology.json": {
+          "rows": null,
+          "sha256": "d9ce5b7f189409f0bd92780a5073fdd558baf14930fed9f99bee9a3fe1277a9a"
+        },
+        "organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "8d3fd81558a11defb70c9d137b3def7487d4e22d83b618a2aa24077afc08e3d9"
+        },
+        "prices.csv": {
+          "rows": 58,
+          "sha256": "f9e448b8f7413126b23998484de22adbf10d1f16b8131f4c5fde3e84b8cd1ee5"
+        },
+        "public/atoms.json": {
+          "rows": null,
+          "sha256": "14dcfe3aaeb261417a8d5b11dcd90dbe36bafedc452ddaaf5da95409a7c926c9"
+        },
+        "public/brand_index.csv": {
+          "rows": 1779,
+          "sha256": "5215111367db2f6f0514f2d046a5a43a430df732778001a818d1d6d2ab3e617f"
+        },
+        "public/brand_index.json": {
+          "rows": null,
+          "sha256": "9d23e157e12f293f0d4984639a75376b2b5450c9e41377ce0387da673844ef7a"
+        },
+        "public/claims.csv": {
+          "rows": 15442,
+          "sha256": "09b48185fa5abf8770384a8f9605d5bded3a9443c85127720385dc8305e963f9"
+        },
+        "public/claims.json": {
+          "rows": null,
+          "sha256": "f59128d5a8b9496f10121cfa33876073e5128c3b5fe9b91d5f91fb3b1d0eada7"
+        },
+        "public/cohort_manifest.json": {
+          "rows": null,
+          "sha256": "d254b995c27b0cfd6846d7e0b6955981fbf5dfafa08fb8a4ed7808f7e3daeb5d"
+        },
+        "public/composite.csv": {
+          "rows": 13330,
+          "sha256": "aad5860a121b33e3147a3b0cc31f46cadccc2a1eb1e5d1b4e52b07eea4e9f14d"
+        },
+        "public/composite.json": {
+          "rows": null,
+          "sha256": "25c698049230b471c1623cbcaa5918db3c72c6a819e1fd83625aec8a7b5111e6"
+        },
+        "public/data-dictionary.json": {
+          "rows": null,
+          "sha256": "6638523c4809700eb77abd6fae2ddeec97cdc0821b6d63955e702bedfee73a7b"
+        },
+        "public/entities.csv": {
+          "rows": 17057,
+          "sha256": "e18a1d514c879c265a118baa5743d37602c63fb846c376834a415dcc58def5c0"
+        },
+        "public/entities.json": {
+          "rows": null,
+          "sha256": "69825e78759a02d8c201ffe0586c7f5f07e1baa86642b6fd068278c9de90bf58"
+        },
+        "public/evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "0868bf0b30c30d45ac9700c922848b02f5352cf0b39de8f8275af7aa349c3761"
+        },
+        "public/evidence_ledger.json": {
+          "rows": null,
+          "sha256": "678b44ed418437b264efe5392ed86824e697e6b4f87eaaafb15b875cb298fade"
+        },
+        "public/label_versions.csv": {
+          "rows": 17014,
+          "sha256": "1e0ef06a02cd276783078a704ce54a86661e67a8e5d9f5bfc4872539f86d9d4a"
+        },
+        "public/label_versions.json": {
+          "rows": null,
+          "sha256": "6fc009bba3a9caff7965667221498ce9fba6e27674b3c54120818e42d9f5a737"
+        },
+        "public/measurand_catalog.json": {
+          "rows": null,
+          "sha256": "4387750ed8f20dc09dca07433112ed99d9f049bafeb18e92c4bae3616eeaa209"
+        },
+        "public/measurements.csv": {
+          "rows": 11,
+          "sha256": "32798dbb071b008b1590de5337663c50066abd67728cbfa470892793b1d353ce"
+        },
+        "public/measurements.json": {
+          "rows": null,
+          "sha256": "9f5323e1046a592a2d9ad0204aefefb8cf03f855d71ec76958427fbb545da83c"
+        },
+        "public/methodology.json": {
+          "rows": null,
+          "sha256": "d9ce5b7f189409f0bd92780a5073fdd558baf14930fed9f99bee9a3fe1277a9a"
+        },
+        "public/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "a0c531b520429399b6aaa0cab98629d60b01171f31a02926b92709b49a9623d1"
+        },
+        "public/organism_rows.json": {
+          "rows": null,
+          "sha256": "726a488ba1cfd06309ed202ea5d53ea0db21fdc80d8f9727504cd3756ddc7984"
+        },
+        "public/pages-brand.json": {
+          "rows": null,
+          "sha256": "20d44e634e192b7fd028d3a390cda595069a5a75972eb0ea8573063ee469b536"
+        },
+        "public/pages-commercial-index.json": {
+          "rows": null,
+          "sha256": "d2d49ef050fb8670e2731eed728f4772f9a75f3b9bbfd7466986197901d8ba58"
+        },
+        "public/pages-comparison.json": {
+          "rows": null,
+          "sha256": "2a10fe1ecb663dbbff453c0a8e3879e137eabc5eaa63892fcafea5a82f532468"
+        },
+        "public/pages-editorial.json": {
+          "rows": null,
+          "sha256": "2a19cf17c28bc19024e10f12d387b0be304237cc9feec4a9ddf25b00905a6d78"
+        },
+        "public/pages-entity-index.json": {
+          "rows": null,
+          "sha256": "16821ff7eaccc2fe39c17fa663619bba4e7fa679cb509aad1a14bcad625e620d"
+        },
+        "public/pages-entity.json": {
+          "rows": null,
+          "sha256": "e5975de045c7dbee71718292c7fcca01b1e20e93bbf310ce3adcde6569dda91d"
+        },
+        "public/pages-hub.json": {
+          "rows": null,
+          "sha256": "425604002aef096276572fc9722491b6ab25e1a2420ee9742eeeb0a886d44caf"
+        },
+        "public/pages-measurement.json": {
+          "rows": null,
+          "sha256": "9532ef22af02d5869ea0548afb4f3910ea1c3e0b9cd17c71b5d93b85686d09f4"
+        },
+        "public/pages-product.json": {
+          "rows": null,
+          "sha256": "919429c0d3a6f1395c73d53cd4601564618d309875b9986f7be38039ce62ce26"
+        },
+        "public/pages-report.json": {
+          "rows": null,
+          "sha256": "815b94a42eedcb5b691ad38333f0f0d598cc2a95eb2dcb603d67c46527b0a89b"
+        },
+        "public/pages-tool.json": {
+          "rows": null,
+          "sha256": "698d7ae04b22402d9f46fc1c9aedf5370ad6f9d4548af04ee382c807c027e27f"
+        },
+        "public/prices.csv": {
+          "rows": 58,
+          "sha256": "f9e448b8f7413126b23998484de22adbf10d1f16b8131f4c5fde3e84b8cd1ee5"
+        },
+        "public/prices.json": {
+          "rows": null,
+          "sha256": "bca4b1d03742d579cf7b6cdd64e66deb1bec66d49c6c2216f7e0316c4b304b42"
+        },
+        "public/review_panels.csv": {
+          "rows": 54,
+          "sha256": "fda72503830fb43e84cf1bac15af31aac16e668aa0130f8e5d14924add1af3e2"
+        },
+        "public/review_panels.json": {
+          "rows": null,
+          "sha256": "a711d3c5165c69ae2a19f4a543994a16c34edc3112da3dc20694c1631dfb7678"
+        },
+        "public/rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "public/site-pages.json": {
+          "rows": null,
+          "sha256": "653306fd0c5f431966e8e1b4f2da663f04562469a82390b237fb6e179601c6aa"
+        },
+        "public/sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "f76ff9d191a41c82ba624c2f653a03fb1af7c81234aa4e27b4d7d01a216f311a"
+        },
+        "public/sku_evidence.json": {
+          "rows": null,
+          "sha256": "1e8d9861d79d60699e5d722c0d8721b20b15397f64a8273126c4979c4d044216"
+        },
+        "public/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "309b44d867f7f4354c302ed1bdb22c4bda51cc40274c78543d6bcf847542cbda"
+        },
+        "public/synonyms.json": {
+          "rows": null,
+          "sha256": "e5d43318696d83f8ad5729932416296125f716d9ae79d5c0347be18e5084e18f"
+        },
+        "review_panels.csv": {
+          "rows": 54,
+          "sha256": "fda72503830fb43e84cf1bac15af31aac16e668aa0130f8e5d14924add1af3e2"
+        },
+        "rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "site-pages.json": {
+          "rows": null,
+          "sha256": "006345d66f79147d6c9bf0ca15954ddadbe79cf408925fd281212b98e1a1117b"
+        },
+        "sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "f76ff9d191a41c82ba624c2f653a03fb1af7c81234aa4e27b4d7d01a216f311a"
+        },
+        "synonyms.csv": {
+          "rows": 9224,
+          "sha256": "edf18b4c024be8e64bb96f992041a4753f9f2bbba83ba8bc68bad71b25d46474"
+        },
+        "w0-joint-table.md": {
+          "rows": null,
+          "sha256": "1707c7d5a7abe10bb87722e9c974f44e0dcda6e01c0c5337008ecf734032e7b6"
+        }
+      },
+      "generated_at": "2026-09-20T00:00:00Z",
+      "page_count": 3161,
+      "source_sha256": "4c5b6e09b019e36937e78daf91aeaa67b5e86345e927f1ed2afbb415a6e1b858"
+    },
+    {
+      "build_no": 9,
+      "files": {
+        "atoms.json": {
+          "rows": null,
+          "sha256": "c808712b61688933723ec70f13b80e8a2dc6c53ad16ba8c382da2e856d7fa6ef"
+        },
+        "brand_index.csv": {
+          "rows": 1779,
+          "sha256": "b6f2c6600d3fef6a840b3fad43614c0e24484a46b600287024e7c91965f7c8ec"
+        },
+        "canary.json": {
+          "rows": null,
+          "sha256": "cc9d5ed6c561c13e14903adc13d2a2bb1324ba1886908c983647eac4e65159af"
+        },
+        "claims.csv": {
+          "rows": 15442,
+          "sha256": "df798bf751e624e07d6698bc21f202679769c9a998d657185d644a912d7de331"
+        },
+        "cohort_manifest.json": {
+          "rows": null,
+          "sha256": "54acac11872f219e97c0a8cad5b7ccb015f7614ee75f31dfa210fcae042497e5"
+        },
+        "composite.csv": {
+          "rows": 13330,
+          "sha256": "a5289c33fd5fb41c4204b84e306589281065c5f49926e097ac415aace6d44990"
+        },
+        "data-dictionary.json": {
+          "rows": null,
+          "sha256": "26af77623a3816a5273e8bb64e4f5ece506da67d483b816ab3692fcaf7e93447"
+        },
+        "entities.csv": {
+          "rows": 17057,
+          "sha256": "bcc5561ddb4c3b89ffac924a2cefe888dd0bc46f7c4f8b82aa46aaf9553e9aa3"
+        },
+        "evidence-changes.json": {
+          "rows": null,
+          "sha256": "8d8764dffec7cfaa2b8cc5d0eea8c440e197a435e1a2fd1681447f42c3d2064c"
+        },
+        "evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "d753c8855e31ddc92fc96b26e3d4ac9694c6097ccad15af1cf6cd031c9c813a0"
+        },
+        "go-links.json": {
+          "rows": null,
+          "sha256": "3b68a528c626c3dbc892046cd6bbd18d8f807aa00c2e3b98758d0ea1ae871578"
+        },
+        "identity-merges.json": {
+          "rows": null,
+          "sha256": "800c2c19c2616f596399a57c762a3cb235fc475e99c800c95fb57716b1707bd4"
+        },
+        "label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "c98cee08c8d9ee27ea2e6eee7a42cb05249ba2f089c15482e4e76c312ca1378f"
+        },
+        "label_versions.csv": {
+          "rows": 17014,
+          "sha256": "c887ee8729017593e51a1d8ee194f403acda4aafa73d3cd748a8249bc2c4a4e2"
+        },
+        "licensed/label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "c98cee08c8d9ee27ea2e6eee7a42cb05249ba2f089c15482e4e76c312ca1378f"
+        },
+        "licensed/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "256b6707a2dfdbb2cbb3ba32ba0af6fde4e3d17b92b352bdde61264721f2e2b1"
+        },
+        "licensed/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "291194e8b79e6e5e2900ad2be02db2ff1af2be7b4e84e6464d16bec8316f3a2c"
+        },
+        "measurand_catalog.json": {
+          "rows": null,
+          "sha256": "18a60b5ae5fcbe556f3be87c0f02030e342fc9991f99e522393538e15a080e01"
+        },
+        "measurements.csv": {
+          "rows": 11,
+          "sha256": "8e08f364a041783cdce47db38724fea0a3d2b73a7b1b0b561f373dfb99768287"
+        },
+        "methodology.json": {
+          "rows": null,
+          "sha256": "a0aa7ba1c20f15fd9d72e86ed80f7f60f017cef871b33f2a17285d9a64f04739"
+        },
+        "organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "bd619f74c343f403f2b061e134b795ff1c93cc5bc93d99815fbbd5987045473f"
+        },
+        "prices.csv": {
+          "rows": 58,
+          "sha256": "d0f71500c74bd804ea2f88e8a936aaa2247984f006ff67a0f9b9cf43ffdfea91"
+        },
+        "public/atoms.json": {
+          "rows": null,
+          "sha256": "c808712b61688933723ec70f13b80e8a2dc6c53ad16ba8c382da2e856d7fa6ef"
+        },
+        "public/brand_index.csv": {
+          "rows": 1779,
+          "sha256": "b6f2c6600d3fef6a840b3fad43614c0e24484a46b600287024e7c91965f7c8ec"
+        },
+        "public/brand_index.json": {
+          "rows": null,
+          "sha256": "d2dc00b0aac7ea3aaade0b217e33dc649d7d9aba4bced98eaad61da7181a3ce9"
+        },
+        "public/claims.csv": {
+          "rows": 15442,
+          "sha256": "df798bf751e624e07d6698bc21f202679769c9a998d657185d644a912d7de331"
+        },
+        "public/claims.json": {
+          "rows": null,
+          "sha256": "8fae8ee3d3c3d817c7d63cf0f21d67da2aa92d39d09e04953908345752b46d83"
+        },
+        "public/cohort_manifest.json": {
+          "rows": null,
+          "sha256": "54acac11872f219e97c0a8cad5b7ccb015f7614ee75f31dfa210fcae042497e5"
+        },
+        "public/composite.csv": {
+          "rows": 13330,
+          "sha256": "a5289c33fd5fb41c4204b84e306589281065c5f49926e097ac415aace6d44990"
+        },
+        "public/composite.json": {
+          "rows": null,
+          "sha256": "b6730057f0d5f9ba3822aeeb0121a25fbb6ab87fdf9b3cac2cd73eff63aaf3fc"
+        },
+        "public/data-dictionary.json": {
+          "rows": null,
+          "sha256": "26af77623a3816a5273e8bb64e4f5ece506da67d483b816ab3692fcaf7e93447"
+        },
+        "public/entities.csv": {
+          "rows": 17057,
+          "sha256": "bcc5561ddb4c3b89ffac924a2cefe888dd0bc46f7c4f8b82aa46aaf9553e9aa3"
+        },
+        "public/entities.json": {
+          "rows": null,
+          "sha256": "abc4cc1ff609e146a2111b547f718e5a1e4358939f19ad6abc3264c19e04675e"
+        },
+        "public/evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "d753c8855e31ddc92fc96b26e3d4ac9694c6097ccad15af1cf6cd031c9c813a0"
+        },
+        "public/evidence_ledger.json": {
+          "rows": null,
+          "sha256": "f381fdf2f44464b0efbd7dbaeb50203c680756c8eed30d819424835f39c6349b"
+        },
+        "public/label_versions.csv": {
+          "rows": 17014,
+          "sha256": "e33b5f9fc4f43b66addb48e307a904c195eea91cb62f6fda67bcb93b4ce222d6"
+        },
+        "public/label_versions.json": {
+          "rows": null,
+          "sha256": "6e36c38d7b96955e54158ea2537f7f936ebf01e4e3a04340a25e17c457383fb1"
+        },
+        "public/measurand_catalog.json": {
+          "rows": null,
+          "sha256": "18a60b5ae5fcbe556f3be87c0f02030e342fc9991f99e522393538e15a080e01"
+        },
+        "public/measurements.csv": {
+          "rows": 11,
+          "sha256": "8e08f364a041783cdce47db38724fea0a3d2b73a7b1b0b561f373dfb99768287"
+        },
+        "public/measurements.json": {
+          "rows": null,
+          "sha256": "5e185272ac7aa8179f30015f2fe8712fc6ad8665179ad0bf9d9399b71b50380d"
+        },
+        "public/methodology.json": {
+          "rows": null,
+          "sha256": "a0aa7ba1c20f15fd9d72e86ed80f7f60f017cef871b33f2a17285d9a64f04739"
+        },
+        "public/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "3c2629dc73580cef76840a8b544088c47fdcb0fa5ce215d47feefb5ee281c2b9"
+        },
+        "public/organism_rows.json": {
+          "rows": null,
+          "sha256": "f23b8f376fb7923f6a629be06b327835f4b42afb0ab70f129e2bebe3515c0bfe"
+        },
+        "public/pages-brand.json": {
+          "rows": null,
+          "sha256": "6a7495686c68fb9d4a153a88edb0f192d4d286d076951478095d3fe73ea55eaa"
+        },
+        "public/pages-commercial-index.json": {
+          "rows": null,
+          "sha256": "279f86f562fe83a57102fe7067e466b8826a85ae2cfe55567e505103b40fcd61"
+        },
+        "public/pages-comparison.json": {
+          "rows": null,
+          "sha256": "2292e8441a4c34dcc7b275c4b6f846d8339a60139b8c473b0614f1769e3f6d1e"
+        },
+        "public/pages-editorial.json": {
+          "rows": null,
+          "sha256": "47c54b77b6e36f7f27f420f02a84e3d4295a09b1a4930a29b81fceac3d91fc35"
+        },
+        "public/pages-entity-index.json": {
+          "rows": null,
+          "sha256": "6a725ca54215e9f41d9cfad6618195d312b58ec79fbb0a58c2fa357045b5420c"
+        },
+        "public/pages-entity.json": {
+          "rows": null,
+          "sha256": "2b05e886a8e7c2a6cc5b54fdd1430e610d2e6c5b231e7a5cb4c5f4f90d7e5770"
+        },
+        "public/pages-hub.json": {
+          "rows": null,
+          "sha256": "e1b0f1ddc81425e9a0540205d892fe95d349337b3b328b4d5e0fcd1a4c126979"
+        },
+        "public/pages-measurement.json": {
+          "rows": null,
+          "sha256": "3f8c0ed697f8af0351d64f8ad35aae6ad4c056fb3ff68f7881f40af7dabaa0b7"
+        },
+        "public/pages-product.json": {
+          "rows": null,
+          "sha256": "79c2b5b6ab3c763075c8bdfef6771af2b229fdf3612c2f496b609ebdc7404b7b"
+        },
+        "public/pages-report.json": {
+          "rows": null,
+          "sha256": "9aaf18609f426ec57029462b61153e10797faea27063aa6ac4570ff03ec9f2dc"
+        },
+        "public/pages-tool.json": {
+          "rows": null,
+          "sha256": "5310dd8ea7e5f5ff37d58a9341a83ded109f0edaabad8b8c45a54126eb13bde3"
+        },
+        "public/prices.csv": {
+          "rows": 58,
+          "sha256": "d0f71500c74bd804ea2f88e8a936aaa2247984f006ff67a0f9b9cf43ffdfea91"
+        },
+        "public/prices.json": {
+          "rows": null,
+          "sha256": "46b11bdc16faa1bf728e1905eeb014519d3bf5be7f3222b13dc057c5d746dfd7"
+        },
+        "public/review_panels.csv": {
+          "rows": 54,
+          "sha256": "a46b17a582f5a181301e6a49bd8778d59d30a1aa192a4f55669924076b293545"
+        },
+        "public/review_panels.json": {
+          "rows": null,
+          "sha256": "b5e1ccbc98358fb12ad407beb1e0a066508a85c21d99d10daece6e7156760b97"
+        },
+        "public/rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "public/site-pages.json": {
+          "rows": null,
+          "sha256": "1bcb29fb5d9766b2aef90c766e9720d202585999806da26396e24a6d7a4b9c6d"
+        },
+        "public/sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "c889bba51118a4172790f9423eaea6a1e99d4e195030374526904a8c36896a14"
+        },
+        "public/sku_evidence.json": {
+          "rows": null,
+          "sha256": "d1d3b576c2b796778b6a0eed1480cf2917ce1940633847554e5e3d50700c4023"
+        },
+        "public/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "0fdb93dee029cb3a54cdb790d27ea79fb1c76525114599edae8a9108c73a4816"
+        },
+        "public/synonyms.json": {
+          "rows": null,
+          "sha256": "ade4cfac62c38fab48f7ddf2049dc2cd5348fd78eb7af825963d3d53c21aa082"
+        },
+        "review_panels.csv": {
+          "rows": 54,
+          "sha256": "a46b17a582f5a181301e6a49bd8778d59d30a1aa192a4f55669924076b293545"
+        },
+        "rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "site-pages.json": {
+          "rows": null,
+          "sha256": "5ba5396aa9afb8fab0671428d505dfd9b16341f1ff134b1e06d0d52e49997e80"
+        },
+        "sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "c889bba51118a4172790f9423eaea6a1e99d4e195030374526904a8c36896a14"
+        },
+        "synonyms.csv": {
+          "rows": 9224,
+          "sha256": "32de70b1ef7e09a5f8ab2d11dadfec667c571d43caca133079a6ce3cb0812140"
+        },
+        "w0-joint-table.md": {
+          "rows": null,
+          "sha256": "a6a440a567d70946d58e37eb675adbd9eb52021e6a414152a3d9fe77f2e9edd8"
+        }
+      },
+      "generated_at": "2026-09-20T00:00:00Z",
+      "page_count": 3161,
+      "source_sha256": "99c7ff34b26b51fbf4f351231f190d87c3c9d271a7e9ffb187845323e15c6725"
+    },
+    {
+      "build_no": 10,
+      "files": {
+        "atoms.json": {
+          "rows": null,
+          "sha256": "26c8b4e0d77c9b76d9b10c1ab8055d44a7a02f740229a595040059f7d4188587"
+        },
+        "brand_index.csv": {
+          "rows": 1779,
+          "sha256": "7c03758019cc7b5811c2432d31a17e8926676a0cbb38728ed2dc4cd755ff3c27"
+        },
+        "canary.json": {
+          "rows": null,
+          "sha256": "bab154c357351e2f158d268b3450cf0a83df0df7f14dae6beff4e7bc665cc4ea"
+        },
+        "claims.csv": {
+          "rows": 15442,
+          "sha256": "2ccbf4fcc06352e8493fb6d3c6a3742fd8dca2f89b48c08d35abd6b476edd7ca"
+        },
+        "cohort_manifest.json": {
+          "rows": null,
+          "sha256": "d3b639ebad50abab4a686fdfcedb0447e0c10b627038aabae9ce8df532bd4498"
+        },
+        "composite.csv": {
+          "rows": 13330,
+          "sha256": "9af98d4cc56e0997e60637ae9e2327113f368d2c3cb2ea55a2c02748c6c545e7"
+        },
+        "data-dictionary.json": {
+          "rows": null,
+          "sha256": "97c213f8110fcebb4af9f964f2cb1231008fc00518bed66281fffdb92b5146ff"
+        },
+        "entities.csv": {
+          "rows": 17057,
+          "sha256": "6c0060c6dbcbef0904791fefa4677a9b046cefa723ba8ac1b2e0e366b0b590fb"
+        },
+        "evidence-changes.json": {
+          "rows": null,
+          "sha256": "8d8764dffec7cfaa2b8cc5d0eea8c440e197a435e1a2fd1681447f42c3d2064c"
+        },
+        "evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "69c327d4c9b7158cfba197c1df155b14b87f5fb71f55b4b51012bb9d058c5e01"
+        },
+        "go-links.json": {
+          "rows": null,
+          "sha256": "8ee7b0955a917167f57784e39fc22298e95915514e1b2443156bae1e69d084c5"
+        },
+        "identity-merges.json": {
+          "rows": null,
+          "sha256": "112ae7a6db66137b2713b043e62873586de5d52ad083caadaa1a669141139b0d"
+        },
+        "label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "db9b15ada174c77acb8eec5561355dee53641f828b7d8589766824d6e7249fdd"
+        },
+        "label_versions.csv": {
+          "rows": 17014,
+          "sha256": "e8eb710bf2c4e3587936a83af2f3ce10821b28ac679b963ec69d95ff9dfe39e6"
+        },
+        "licensed/label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "db9b15ada174c77acb8eec5561355dee53641f828b7d8589766824d6e7249fdd"
+        },
+        "licensed/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "d44581c6b27ec1a186e163606edef9af226d3480469a77ad6cd39700ca78e734"
+        },
+        "licensed/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "fc2124c68a09d576da18ddb91e9822b5fa10fce02dff4e09795f0a6d6ad6fb2f"
+        },
+        "measurand_catalog.json": {
+          "rows": null,
+          "sha256": "115c553365d1bc75fd4912130eb91f4bcf00138783456f5676b58eda3159a73e"
+        },
+        "measurements.csv": {
+          "rows": 11,
+          "sha256": "38c5c4664d75a90aa034e4211c0205d81439b1f1c7a9bf1716c2c9c4d404d791"
+        },
+        "methodology.json": {
+          "rows": null,
+          "sha256": "1f46892982ca66446ddf320dfcbd3ed60d71c59082a0e15d21cfc99211de5970"
+        },
+        "organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "5c879b3bb8b7c9a89b3fdfbd0b84065fc7254e90ccdddcfbcfd5ba5b58668911"
+        },
+        "prices.csv": {
+          "rows": 58,
+          "sha256": "84923f0cbf562324f9e51a2438142c35ef002116077d5b1d66187b00b578b332"
+        },
+        "public/atoms.json": {
+          "rows": null,
+          "sha256": "26c8b4e0d77c9b76d9b10c1ab8055d44a7a02f740229a595040059f7d4188587"
+        },
+        "public/brand_index.csv": {
+          "rows": 1779,
+          "sha256": "7c03758019cc7b5811c2432d31a17e8926676a0cbb38728ed2dc4cd755ff3c27"
+        },
+        "public/brand_index.json": {
+          "rows": null,
+          "sha256": "bff52e59e99acd973e2ffe6f06bc440924243f2fc6a9b8f6fe4c7fb5649a8cb7"
+        },
+        "public/claims.csv": {
+          "rows": 15442,
+          "sha256": "2ccbf4fcc06352e8493fb6d3c6a3742fd8dca2f89b48c08d35abd6b476edd7ca"
+        },
+        "public/claims.json": {
+          "rows": null,
+          "sha256": "8a0cf88eeb683b1a608c88f2db414e4b7e7c16c2c59ddfb303c86dacc7c6a7dd"
+        },
+        "public/cohort_manifest.json": {
+          "rows": null,
+          "sha256": "d3b639ebad50abab4a686fdfcedb0447e0c10b627038aabae9ce8df532bd4498"
+        },
+        "public/composite.csv": {
+          "rows": 13330,
+          "sha256": "9af98d4cc56e0997e60637ae9e2327113f368d2c3cb2ea55a2c02748c6c545e7"
+        },
+        "public/composite.json": {
+          "rows": null,
+          "sha256": "a2f8a4665a40449da92afa09eca59b7dea276d2bfd717b43543cca5c1ad4022e"
+        },
+        "public/data-dictionary.json": {
+          "rows": null,
+          "sha256": "97c213f8110fcebb4af9f964f2cb1231008fc00518bed66281fffdb92b5146ff"
+        },
+        "public/entities.csv": {
+          "rows": 17057,
+          "sha256": "6c0060c6dbcbef0904791fefa4677a9b046cefa723ba8ac1b2e0e366b0b590fb"
+        },
+        "public/entities.json": {
+          "rows": null,
+          "sha256": "0628dd7b0e892c25cbec172d8f1e2682172f1acad344356cd01fc2e3c0e2439f"
+        },
+        "public/evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "69c327d4c9b7158cfba197c1df155b14b87f5fb71f55b4b51012bb9d058c5e01"
+        },
+        "public/evidence_ledger.json": {
+          "rows": null,
+          "sha256": "fb944b0c519d1b7cc7fc52de99c1b151bf50b6d933e3d90fc0fee14e81622454"
+        },
+        "public/label_versions.csv": {
+          "rows": 17014,
+          "sha256": "d6e7096a2143b13065b7f7a48620b39084eaea2eed4fd96751215572032dee9f"
+        },
+        "public/label_versions.json": {
+          "rows": null,
+          "sha256": "5b2e2b8ec5a27767d494bc21bbc7ae2835a329400493630a193f778cc8518206"
+        },
+        "public/measurand_catalog.json": {
+          "rows": null,
+          "sha256": "115c553365d1bc75fd4912130eb91f4bcf00138783456f5676b58eda3159a73e"
+        },
+        "public/measurements.csv": {
+          "rows": 11,
+          "sha256": "38c5c4664d75a90aa034e4211c0205d81439b1f1c7a9bf1716c2c9c4d404d791"
+        },
+        "public/measurements.json": {
+          "rows": null,
+          "sha256": "6cf8bf9d5afcb8b9e5ed4439a93213100af450c2bc8f63980ac3abfdd9943f88"
+        },
+        "public/methodology.json": {
+          "rows": null,
+          "sha256": "1f46892982ca66446ddf320dfcbd3ed60d71c59082a0e15d21cfc99211de5970"
+        },
+        "public/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "8eac55f86da3a0548ff6be9d699eec51679983c956fdcb3d82fa679b5dd036b6"
+        },
+        "public/organism_rows.json": {
+          "rows": null,
+          "sha256": "b6150c1340c48082c2ea9dab2f8d217f8ebd1065f8e7cba14d69163ca63df451"
+        },
+        "public/pages-brand.json": {
+          "rows": null,
+          "sha256": "d8632a0574cefc832b0b4e607e9dd73344f3d5cba2f8e5f933c2c429a4bed77e"
+        },
+        "public/pages-commercial-index.json": {
+          "rows": null,
+          "sha256": "f5df4203fbad455e0530eea311923f94e77c9f68e5c6420684c227471beade36"
+        },
+        "public/pages-comparison.json": {
+          "rows": null,
+          "sha256": "713a7af625f8b51b2451314821af78d1e332afcbb15cec08f5f07afdb62f4040"
+        },
+        "public/pages-editorial.json": {
+          "rows": null,
+          "sha256": "913769f53267bee9f41b209707d72b74982569c8986f9257777ff2f3349555e1"
+        },
+        "public/pages-entity-index.json": {
+          "rows": null,
+          "sha256": "108ebcde5150a9e688c1c628609d3157d84940452d1026817c02a14c6581cd9b"
+        },
+        "public/pages-entity.json": {
+          "rows": null,
+          "sha256": "56b0f44ca45c824710cc67672ebb472e31086df7cf01cf2d0d153dc7ef16cd3b"
+        },
+        "public/pages-hub.json": {
+          "rows": null,
+          "sha256": "d05a2db20308c8054ec1d27433462a28800e237e7f953b428980c3c2311dd2e7"
+        },
+        "public/pages-measurement.json": {
+          "rows": null,
+          "sha256": "ca006c5a922304e81aa2db0e49985bac841fdfdc03e8bf82b5bfd8d1143bbee9"
+        },
+        "public/pages-product.json": {
+          "rows": null,
+          "sha256": "d92fde9129c7c9d0db0198db54c5d407e8514de0377a6ba7e8aad0076e526ee2"
+        },
+        "public/pages-report.json": {
+          "rows": null,
+          "sha256": "dd743d8d9fa33f43e4effa019a987b6945c1e7a013b1208c0d202cebeb443607"
+        },
+        "public/pages-tool.json": {
+          "rows": null,
+          "sha256": "d24384fed1397ec22182aad95e3b5ba48785d2ca3664e7d8fb50ab2ae12ff5b5"
+        },
+        "public/prices.csv": {
+          "rows": 58,
+          "sha256": "84923f0cbf562324f9e51a2438142c35ef002116077d5b1d66187b00b578b332"
+        },
+        "public/prices.json": {
+          "rows": null,
+          "sha256": "ce6cdfcf161ced59e473ac543a45f824e6d2b20386e344b981ec27949167ad4e"
+        },
+        "public/review_panels.csv": {
+          "rows": 54,
+          "sha256": "eb27557d75f0f81b3597af02a20235854edb7e2a5ff2ae03896717af0e3880a3"
+        },
+        "public/review_panels.json": {
+          "rows": null,
+          "sha256": "103c72981eedd442d123cbc44f650271c19ac27bfcd322780c6a1cd181ded2d4"
+        },
+        "public/rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "public/site-pages.json": {
+          "rows": null,
+          "sha256": "207578c0d5b00ebd3a8f3c323e6341af4dc1d54b90b47e4c8c198ad220131d2b"
+        },
+        "public/sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "309b54a519917fc052848be81be72f957521dc565f75380ddaae597cb38b263b"
+        },
+        "public/sku_evidence.json": {
+          "rows": null,
+          "sha256": "2ed9c2b12c386ef5a6c4ae258fea58cf098f2c63eae7d55849f967d7c884c8b4"
+        },
+        "public/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "71d362fd5732a0560926ab28130c76f72111b7b1f5e47bf1b1e77485c42b617b"
+        },
+        "public/synonyms.json": {
+          "rows": null,
+          "sha256": "10d697ff3e8d888f28167ce1f6bda936aeb862d2f13989fa1f7403c270815e59"
+        },
+        "review_panels.csv": {
+          "rows": 54,
+          "sha256": "eb27557d75f0f81b3597af02a20235854edb7e2a5ff2ae03896717af0e3880a3"
+        },
+        "rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "site-pages.json": {
+          "rows": null,
+          "sha256": "53afab7c2dd2a50aa6cd61c3a113803bda805e3e4f7e9d79a7dbddd876fbdb9e"
+        },
+        "sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "309b54a519917fc052848be81be72f957521dc565f75380ddaae597cb38b263b"
+        },
+        "synonyms.csv": {
+          "rows": 9224,
+          "sha256": "88164710671865fb8b336be240805edf9b415d3e8866a1bb5fa713e87a4503d6"
+        },
+        "w0-joint-table.md": {
+          "rows": null,
+          "sha256": "b237b36d0b70b11d3b88cdfabdf51e831be9904066c9cfb5bcbe9e4a2afc72c2"
+        }
+      },
+      "generated_at": "2026-09-20T00:00:00Z",
+      "page_count": 3161,
+      "source_sha256": "4d8e942a4cdc1a1b315d11576a1414f5151b340c4ad001563425bbd4e80ef2e6"
+    },
+    {
+      "build_no": 11,
+      "files": {
+        "atoms.json": {
+          "rows": null,
+          "sha256": "5d977d18dd419ede000d81fe41576b7c3952557d22e4fb46a580e06c7976af8c"
+        },
+        "brand_index.csv": {
+          "rows": 1779,
+          "sha256": "48f266648f05971eaa315885f7d913d49bb6d9ee28bf66872006b46c1dd931ca"
+        },
+        "canary.json": {
+          "rows": null,
+          "sha256": "bcdae943ac924c459e68acb67b045aae5ce395366991029499480787fe31cad0"
+        },
+        "claims.csv": {
+          "rows": 15442,
+          "sha256": "39aa25f9a14e65b200453457b5a92044302f0ff27934418f26ee4849e2f1d6c2"
+        },
+        "cohort_manifest.json": {
+          "rows": null,
+          "sha256": "1533ea79ea1cab1e2c5c30a57ccf97f1aa59538e324ec7a65b2f950187ef9c09"
+        },
+        "composite.csv": {
+          "rows": 13330,
+          "sha256": "190461f99123d8cd507d674632aaffcaca292b0b864fc893e9e28d7f7e4048d0"
+        },
+        "data-dictionary.json": {
+          "rows": null,
+          "sha256": "54b58e95ae7e9c38d4ba4dd57dd1def60bcd051cb65c80b97e206f4c259d1ca2"
+        },
+        "entities.csv": {
+          "rows": 17057,
+          "sha256": "392e17eb88d5c6edf1aceb41e6fc437afe19eddd09fbfe2538b147e40e27439a"
+        },
+        "evidence-changes.json": {
+          "rows": null,
+          "sha256": "8d8764dffec7cfaa2b8cc5d0eea8c440e197a435e1a2fd1681447f42c3d2064c"
+        },
+        "evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "36396e169d9f3c9b80b85e98b96e401b4140e1af5db07be1c16ec76b54fe2fdf"
+        },
+        "go-links.json": {
+          "rows": null,
+          "sha256": "0b7ab872f0ae6f40b4ac615d06e27a73e4a05691f449ec56a286f0c8d004c833"
+        },
+        "identity-merges.json": {
+          "rows": null,
+          "sha256": "1f70468ec892c3b662832a54ca9414f33974c86cfa5182c1171357617a18110d"
+        },
+        "label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "f5a09b7dfde7c7a63f9d3514a04dd6ce626f6f483cac1cfa38668138da25aa00"
+        },
+        "label_versions.csv": {
+          "rows": 17014,
+          "sha256": "5e540ed1af18809aa368d4b5eb189369e0f8323e2fd40b5c7edb136a4b6c40af"
+        },
+        "licensed/label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "f5a09b7dfde7c7a63f9d3514a04dd6ce626f6f483cac1cfa38668138da25aa00"
+        },
+        "licensed/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "248ba45e9087a6e4d6124d8b5ea375e291a6a813e58991122fd4b5e5a1b1bd80"
+        },
+        "licensed/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "387d3cf8d89499dff27d9e5e18756441c7a0de23c3093dbbffe55070383907c9"
+        },
+        "measurand_catalog.json": {
+          "rows": null,
+          "sha256": "1327d38d22639f69a7c048a8cce35d4b523dcb6057dae5772d170ee64e2ee369"
+        },
+        "measurements.csv": {
+          "rows": 11,
+          "sha256": "43eeaef3340da8e23ac89dd684685854be05846badb2f6b2df6de3eed23a2905"
+        },
+        "methodology.json": {
+          "rows": null,
+          "sha256": "1d019338ad4906af2bd5be32539e4f51f1ba826cc3611415ee492df0d250671a"
+        },
+        "organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "42e5502e998e612938c5c99288377922a5eb5ede80caab163035274bffb79799"
+        },
+        "prices.csv": {
+          "rows": 58,
+          "sha256": "c0f4a8093b7920920eca59cc0eda3338f67e3d3e72780ade072d6783e709642f"
+        },
+        "public/atoms.json": {
+          "rows": null,
+          "sha256": "5d977d18dd419ede000d81fe41576b7c3952557d22e4fb46a580e06c7976af8c"
+        },
+        "public/brand_index.csv": {
+          "rows": 1779,
+          "sha256": "48f266648f05971eaa315885f7d913d49bb6d9ee28bf66872006b46c1dd931ca"
+        },
+        "public/brand_index.json": {
+          "rows": null,
+          "sha256": "0aeb07c8a2a07398d53fc3bf0cc02d94c7df3579a736e0ed55483bcb8181ca05"
+        },
+        "public/claims.csv": {
+          "rows": 15442,
+          "sha256": "39aa25f9a14e65b200453457b5a92044302f0ff27934418f26ee4849e2f1d6c2"
+        },
+        "public/claims.json": {
+          "rows": null,
+          "sha256": "f2b66028e381c6af9c066f8a08d1cf688437063a7b69b15b7b7678d37eed0497"
+        },
+        "public/cohort_manifest.json": {
+          "rows": null,
+          "sha256": "1533ea79ea1cab1e2c5c30a57ccf97f1aa59538e324ec7a65b2f950187ef9c09"
+        },
+        "public/composite.csv": {
+          "rows": 13330,
+          "sha256": "190461f99123d8cd507d674632aaffcaca292b0b864fc893e9e28d7f7e4048d0"
+        },
+        "public/composite.json": {
+          "rows": null,
+          "sha256": "2c4e4e440cf79290510cb7bb5df5581c79a2427009a019f8534973ba48a23ea0"
+        },
+        "public/data-dictionary.json": {
+          "rows": null,
+          "sha256": "54b58e95ae7e9c38d4ba4dd57dd1def60bcd051cb65c80b97e206f4c259d1ca2"
+        },
+        "public/entities.csv": {
+          "rows": 17057,
+          "sha256": "392e17eb88d5c6edf1aceb41e6fc437afe19eddd09fbfe2538b147e40e27439a"
+        },
+        "public/entities.json": {
+          "rows": null,
+          "sha256": "d5f456df4e9ca3c5cdb30c6e805af4aeac4c24956c650048fd8fab8c8b8d8fcd"
+        },
+        "public/evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "36396e169d9f3c9b80b85e98b96e401b4140e1af5db07be1c16ec76b54fe2fdf"
+        },
+        "public/evidence_ledger.json": {
+          "rows": null,
+          "sha256": "31443b668161a954eb424ff2e7d659fab6088b78e9926a30fa73175cc2ac3892"
+        },
+        "public/label_versions.csv": {
+          "rows": 17014,
+          "sha256": "e53c849f5a2e9dbb47a6453da11bc27b3b44c426f8e3bcaa7c956b9cd38c9222"
+        },
+        "public/label_versions.json": {
+          "rows": null,
+          "sha256": "27c93a639fd505ec5d1deb618a9ae28c370cd0f7d1ad838ebf0680af61b0d2e4"
+        },
+        "public/measurand_catalog.json": {
+          "rows": null,
+          "sha256": "1327d38d22639f69a7c048a8cce35d4b523dcb6057dae5772d170ee64e2ee369"
+        },
+        "public/measurements.csv": {
+          "rows": 11,
+          "sha256": "43eeaef3340da8e23ac89dd684685854be05846badb2f6b2df6de3eed23a2905"
+        },
+        "public/measurements.json": {
+          "rows": null,
+          "sha256": "8736c8375a8e354711c878ce7544b9afd2b50eec090a8efe04eef3d93ecb6eb0"
+        },
+        "public/methodology.json": {
+          "rows": null,
+          "sha256": "1d019338ad4906af2bd5be32539e4f51f1ba826cc3611415ee492df0d250671a"
+        },
+        "public/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "3b2e458b42c8e61104e27c924c2b659e338eb9c44c430f6b3f3a27d6dd5b0430"
+        },
+        "public/organism_rows.json": {
+          "rows": null,
+          "sha256": "afc49235ed943c4ce908288defec09da15dfd0f162f185046c288dcc4daff112"
+        },
+        "public/pages-brand.json": {
+          "rows": null,
+          "sha256": "7c0bbfffd3e14dd12b246ea20f96a25f4bcff58cf245b2762af80d8a5cef1458"
+        },
+        "public/pages-commercial-index.json": {
+          "rows": null,
+          "sha256": "e72183854c8625d2a5a8fb60e6af70589ad683dc7812ad4c83c12ff189d57cca"
+        },
+        "public/pages-comparison.json": {
+          "rows": null,
+          "sha256": "584c8a68cf620c6a3f39a0d8889a2c1f60f7c57b1daa782ed404b35db71184ca"
+        },
+        "public/pages-editorial.json": {
+          "rows": null,
+          "sha256": "3b6e7894e4a6163752bbe4636e61f529888737095412bb6eeb48d9c8ebd0fc5c"
+        },
+        "public/pages-entity-index.json": {
+          "rows": null,
+          "sha256": "cf944dc1a44e028f0b9ac19167d784d21902b140ca68f197c8fb64c58a031c4b"
+        },
+        "public/pages-entity.json": {
+          "rows": null,
+          "sha256": "c10742f68b76c6521d2ae40791cb1a49164c4893bddfb67b6989abdd2ef2c92d"
+        },
+        "public/pages-hub.json": {
+          "rows": null,
+          "sha256": "f94b4e6566ed179103b0fc0848ff571854ce27af3e228103a69297edd0593bb5"
+        },
+        "public/pages-measurement.json": {
+          "rows": null,
+          "sha256": "b47d3e8f5b922edb763f50db90d4254a1e019ee383bf05f08fe28f84b2bd19ce"
+        },
+        "public/pages-product.json": {
+          "rows": null,
+          "sha256": "67901e0043cc4ed9eff2143084ee36d774177bdd5b1df65c1f332ecba136c80d"
+        },
+        "public/pages-report.json": {
+          "rows": null,
+          "sha256": "ebb616bb9e011878ff3dc95143d924a04d7b50abdea1b50ff2c604ad55571d85"
+        },
+        "public/pages-tool.json": {
+          "rows": null,
+          "sha256": "67d939e5b367c92e148890e82266c22bccc2860ed4261fbf8472dfdb735d23b1"
+        },
+        "public/prices.csv": {
+          "rows": 58,
+          "sha256": "c0f4a8093b7920920eca59cc0eda3338f67e3d3e72780ade072d6783e709642f"
+        },
+        "public/prices.json": {
+          "rows": null,
+          "sha256": "cedbf52a9ac815a5416b2e418c9b687a53d050487c9701f113ce28964fc8691a"
+        },
+        "public/review_panels.csv": {
+          "rows": 54,
+          "sha256": "3f84cba91ee7a699898e055e1fa6b3a92899c56a875b8d62bf41d0bdb5872e4b"
+        },
+        "public/review_panels.json": {
+          "rows": null,
+          "sha256": "e2d07aede45b15365effbe962db0ad0420952f6e6c1ac24cfc8521afc8c3b368"
+        },
+        "public/rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "public/site-pages.json": {
+          "rows": null,
+          "sha256": "2e815218ffae16ddf26a83fed27b8ff9bd05e0374d265990832adc9ba001e8c1"
+        },
+        "public/sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "fbc20fd55291c7ffc8ec23e422fbdc5acad649bc3c3f407e52fda18e56833a5b"
+        },
+        "public/sku_evidence.json": {
+          "rows": null,
+          "sha256": "bf5e328d40eafdb6cc277b622c1fd58ad302d0777e6424c622fda89720bf39ff"
+        },
+        "public/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "47dfbb69a71b3e40bcf1240eddbb06050f0efb8fbb978a7891b67d575e68da47"
+        },
+        "public/synonyms.json": {
+          "rows": null,
+          "sha256": "0fbe59792457a5993b378b4413be310f1a317e00a2dc98bbf96de07edfa03c76"
+        },
+        "review_panels.csv": {
+          "rows": 54,
+          "sha256": "3f84cba91ee7a699898e055e1fa6b3a92899c56a875b8d62bf41d0bdb5872e4b"
+        },
+        "rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "site-pages.json": {
+          "rows": null,
+          "sha256": "d866493ab89297e8b5bdc54e3ecd8463cb7473239c2a2c7cfa232df31a78ddf9"
+        },
+        "sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "fbc20fd55291c7ffc8ec23e422fbdc5acad649bc3c3f407e52fda18e56833a5b"
+        },
+        "synonyms.csv": {
+          "rows": 9224,
+          "sha256": "d76e3641bb143cb521f7b21cc4939350bf8c68e30c60049ceb2e539d03e141a9"
+        },
+        "w0-joint-table.md": {
+          "rows": null,
+          "sha256": "7c00ff4764ebbc9ae7534b6af803837c57e32d05683d4a98a98274fa836e4586"
+        }
+      },
+      "generated_at": "2026-09-20T00:00:00Z",
+      "page_count": 3161,
+      "source_sha256": "777373fdff878651ebfdc558e5666559a298c73ac5d9baf92d958342a4289632"
+    },
+    {
+      "build_no": 12,
+      "files": {
+        "atoms.json": {
+          "rows": null,
+          "sha256": "367e6dcba3c393b404735a0cfd439f5e4ed07b67eda5707f62e5ff9c2f1a1178"
+        },
+        "brand_index.csv": {
+          "rows": 1779,
+          "sha256": "10359c320417c07afd9f65dadffd17c14a60a086e4c694bd4592b08adbbe3db5"
+        },
+        "canary.json": {
+          "rows": null,
+          "sha256": "fa19e4a0d46f0c304b87257ab65191c42614219ef68a2c31a383f747f0d6ae51"
+        },
+        "claims.csv": {
+          "rows": 15442,
+          "sha256": "d4c0df8baea8a32e88d2c48dd7fe1b53623910a4ca25ba4f01f4d85a04e59a91"
+        },
+        "cohort_manifest.json": {
+          "rows": null,
+          "sha256": "8990edbd4249b0fd919d805037ab7b936193b0d69cad0e438a6c7a9f461b2b3f"
+        },
+        "composite.csv": {
+          "rows": 13330,
+          "sha256": "c3657aef92ad6348a49119adf6385d61cab6e4f9482ff4a23fab0211826b686c"
+        },
+        "data-dictionary.json": {
+          "rows": null,
+          "sha256": "8c278a16baaf0a4150826dee1e562e38e1fd4c487fa2e689cb2ea97143917469"
+        },
+        "entities.csv": {
+          "rows": 17057,
+          "sha256": "a5450542936fb4787d29477023890f8d84721e6a3a817c366f72b50c4e183fcf"
+        },
+        "evidence-changes.json": {
+          "rows": null,
+          "sha256": "8d8764dffec7cfaa2b8cc5d0eea8c440e197a435e1a2fd1681447f42c3d2064c"
+        },
+        "evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "d555459197c93ab69db4b755e06bfd08ee271cb067b8a49a1dd2915084659ba2"
+        },
+        "go-links.json": {
+          "rows": null,
+          "sha256": "8c6909be879277661002dcf60bd65dd364d9a6bd60556eeb85dac9645e56e44e"
+        },
+        "identity-merges.json": {
+          "rows": null,
+          "sha256": "fa0322d96fd2f6a6dd6dfece9b85fd0b71f6ee8d9af4336e40ba50f4b16c3bf5"
+        },
+        "label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "98ba5f13c9f56837789b94506ccc530ed255703eb07a604db90939271dc0e11d"
+        },
+        "label_versions.csv": {
+          "rows": 17014,
+          "sha256": "9b5109ac32d023d7f499d7d8d34afbf2b9765b550ecb7bcca6a8baf493d5823a"
+        },
+        "licensed/label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "98ba5f13c9f56837789b94506ccc530ed255703eb07a604db90939271dc0e11d"
+        },
+        "licensed/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "c22621c0be2506a7e03435c6c94f13955402ee3a2ce139047177386696ef8235"
+        },
+        "licensed/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "3e2ab2870da3a065233da5029bdd9c9801af718a765014cb6a078de10118f17f"
+        },
+        "measurand_catalog.json": {
+          "rows": null,
+          "sha256": "0ef877e890ac98542d415c6ac6a6d96e2c1297552cd7b6946501526ea792d5ad"
+        },
+        "measurements.csv": {
+          "rows": 11,
+          "sha256": "87de0fea651c95fc7c7d7c3bf559cb089bf72d382284e03d3f0be88514a580c4"
+        },
+        "methodology.json": {
+          "rows": null,
+          "sha256": "3e3df01c663891860b80a8f01f6baed60f2e1ce18830f3e29d03fb59d7b53133"
+        },
+        "organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "ab9655a3863bdd143c361496786abce17d0901dcf23c21f60561b38ffc92b09a"
+        },
+        "prices.csv": {
+          "rows": 58,
+          "sha256": "0b1502896be3d371d57968703976d223398fcb401adcaa2258bc6fd45df6e8fc"
+        },
+        "public/atoms.json": {
+          "rows": null,
+          "sha256": "367e6dcba3c393b404735a0cfd439f5e4ed07b67eda5707f62e5ff9c2f1a1178"
+        },
+        "public/brand_index.csv": {
+          "rows": 1779,
+          "sha256": "10359c320417c07afd9f65dadffd17c14a60a086e4c694bd4592b08adbbe3db5"
+        },
+        "public/brand_index.json": {
+          "rows": null,
+          "sha256": "1d21960e3e8ec62cbb1070f2a59423dadd12010e85cab8e7949a9640ed46de0d"
+        },
+        "public/claims.csv": {
+          "rows": 15442,
+          "sha256": "d4c0df8baea8a32e88d2c48dd7fe1b53623910a4ca25ba4f01f4d85a04e59a91"
+        },
+        "public/claims.json": {
+          "rows": null,
+          "sha256": "50741b4292363d85be20d04b17b6722b7cddf78c74417e2f2d9518977db22dee"
+        },
+        "public/cohort_manifest.json": {
+          "rows": null,
+          "sha256": "8990edbd4249b0fd919d805037ab7b936193b0d69cad0e438a6c7a9f461b2b3f"
+        },
+        "public/composite.csv": {
+          "rows": 13330,
+          "sha256": "c3657aef92ad6348a49119adf6385d61cab6e4f9482ff4a23fab0211826b686c"
+        },
+        "public/composite.json": {
+          "rows": null,
+          "sha256": "dd7c891cd2f11ff0554e9360db48c59b7a9d2f617c8a219d5017061ecd454df4"
+        },
+        "public/data-dictionary.json": {
+          "rows": null,
+          "sha256": "8c278a16baaf0a4150826dee1e562e38e1fd4c487fa2e689cb2ea97143917469"
+        },
+        "public/entities.csv": {
+          "rows": 17057,
+          "sha256": "a5450542936fb4787d29477023890f8d84721e6a3a817c366f72b50c4e183fcf"
+        },
+        "public/entities.json": {
+          "rows": null,
+          "sha256": "3f85231d0d1f642791535abc62ee88061e3cf211069a20d2ff019a6c308164eb"
+        },
+        "public/evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "d555459197c93ab69db4b755e06bfd08ee271cb067b8a49a1dd2915084659ba2"
+        },
+        "public/evidence_ledger.json": {
+          "rows": null,
+          "sha256": "e658c8e0e71fd450b7cbc6b8a77cfc15998a7dd9da48fafc720aa01400d0460d"
+        },
+        "public/label_versions.csv": {
+          "rows": 17014,
+          "sha256": "972a90d5a2ce30f7cc0c21e001d327150406eb398ec3abac096e67508638a121"
+        },
+        "public/label_versions.json": {
+          "rows": null,
+          "sha256": "f25126c37fb5416bd6d84f9790629a4438ba53679077f809c7cba1209aab49eb"
+        },
+        "public/measurand_catalog.json": {
+          "rows": null,
+          "sha256": "0ef877e890ac98542d415c6ac6a6d96e2c1297552cd7b6946501526ea792d5ad"
+        },
+        "public/measurements.csv": {
+          "rows": 11,
+          "sha256": "87de0fea651c95fc7c7d7c3bf559cb089bf72d382284e03d3f0be88514a580c4"
+        },
+        "public/measurements.json": {
+          "rows": null,
+          "sha256": "6099634ad7d3bf113920a9b5c592353b103bcfeb217be90d9e19e074bf256148"
+        },
+        "public/methodology.json": {
+          "rows": null,
+          "sha256": "3e3df01c663891860b80a8f01f6baed60f2e1ce18830f3e29d03fb59d7b53133"
+        },
+        "public/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "d342a13b828fd73d7906529b7e2639922cb8cd699af4bb95b225d056c483dca7"
+        },
+        "public/organism_rows.json": {
+          "rows": null,
+          "sha256": "0021f028fc9b88f64f9c39e622f9c2c855424e59b458fba1e610e9f0d870c682"
+        },
+        "public/pages-brand.json": {
+          "rows": null,
+          "sha256": "89de5776ef4dc83586e150c34ed4eff858e7993818482b7ac2587a4f124cf7ca"
+        },
+        "public/pages-commercial-index.json": {
+          "rows": null,
+          "sha256": "17150a8160bee170ca18b8a7bc042f6713e4947592f287dc92e500b3d1a2afc6"
+        },
+        "public/pages-comparison.json": {
+          "rows": null,
+          "sha256": "12a77f5636216b23181f0ec3b2ff4dfffe354968b03bdff279f25a6ce43051ec"
+        },
+        "public/pages-editorial.json": {
+          "rows": null,
+          "sha256": "8471f1effde91a85f229e5dc7435206a385bb7c1289194b2f7a3a2d187f872e6"
+        },
+        "public/pages-entity-index.json": {
+          "rows": null,
+          "sha256": "2eae60bf030e9375ebaebea54271a25c9ccd2c3ba1fbe5a222e874d19d06c55c"
+        },
+        "public/pages-entity.json": {
+          "rows": null,
+          "sha256": "a3f33dcc7a7ce0a2528cdc4323f116847b16f89bfab280b7baf5dde894b10a37"
+        },
+        "public/pages-hub.json": {
+          "rows": null,
+          "sha256": "3ccd67b6713f2f443420716f743469d46b6371f3d5a98147f4ac30917bfecf6e"
+        },
+        "public/pages-measurement.json": {
+          "rows": null,
+          "sha256": "52a8a148b3e0553b77189155b1a4057da85569ec06fd3e6917f1aa08e5737b9a"
+        },
+        "public/pages-product.json": {
+          "rows": null,
+          "sha256": "04de5430335caf504423470c7c05b41cde7453a76b44eb5f32322b51f77a0620"
+        },
+        "public/pages-report.json": {
+          "rows": null,
+          "sha256": "a541a2696a9ea681e2a8b3542d3cb2b6786daddcb44f60272c922926674ede53"
+        },
+        "public/pages-tool.json": {
+          "rows": null,
+          "sha256": "074b4f5ddd25f075d020a689c5fae51c1e7bcd74b80239a1246912576ed4a961"
+        },
+        "public/prices.csv": {
+          "rows": 58,
+          "sha256": "0b1502896be3d371d57968703976d223398fcb401adcaa2258bc6fd45df6e8fc"
+        },
+        "public/prices.json": {
+          "rows": null,
+          "sha256": "b5d6981be22b90a9e55e5e57ab3813fd78f586b3617eaf904f4652e23a9d6b39"
+        },
+        "public/review_panels.csv": {
+          "rows": 54,
+          "sha256": "b9f0511b8d58bed0e5c9df6ddcae62b2a635526602499e03fd2099e9ae310d5d"
+        },
+        "public/review_panels.json": {
+          "rows": null,
+          "sha256": "1a913b0f54e4d3bcd5635d7013e3430e0c4d66707d465adf2473965e5a5c4993"
+        },
+        "public/rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "public/site-pages.json": {
+          "rows": null,
+          "sha256": "4c07ad34ae1a0fc1f59cdd1ec76491d83b2cb395820e6e05e6883e175582f15b"
+        },
+        "public/sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "75f47adeb4c91b61ada8bdb3cc5c5428945a21d3c02296dee86281b84cc88d1e"
+        },
+        "public/sku_evidence.json": {
+          "rows": null,
+          "sha256": "36f42fea47144e568494bfa0c2305c38d2ad2db059f09909f7c570adea2fd5eb"
+        },
+        "public/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "29410abba1393cc4422db0ec81725f795d91fc6441574967271582d7012998ad"
+        },
+        "public/synonyms.json": {
+          "rows": null,
+          "sha256": "2c51c739ba29bed2c6846bb1ce3fec613b2b178cbe7ff6088a400ced6cd4f536"
+        },
+        "review_panels.csv": {
+          "rows": 54,
+          "sha256": "b9f0511b8d58bed0e5c9df6ddcae62b2a635526602499e03fd2099e9ae310d5d"
+        },
+        "rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "site-pages.json": {
+          "rows": null,
+          "sha256": "b2eef35615af8f96020ab78af67d8fc3c59ee0cf53878155f9263fc22c7b9951"
+        },
+        "sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "75f47adeb4c91b61ada8bdb3cc5c5428945a21d3c02296dee86281b84cc88d1e"
+        },
+        "synonyms.csv": {
+          "rows": 9224,
+          "sha256": "3f6dc94e871bc6ab405e82ba1b02dfb0f5f7edbeb1e8a9ceec07737740b768e2"
+        },
+        "w0-joint-table.md": {
+          "rows": null,
+          "sha256": "5da43e518d159937c6f1b43454911d4e97754e41d60df096be30e1ab70ea2211"
+        }
+      },
+      "generated_at": "2026-09-20T00:00:00Z",
+      "page_count": 3161,
+      "source_sha256": "cee203605c35631d020c82a5ab8238b56038961d874f628396074edca368d3f2"
+    },
+    {
+      "build_no": 13,
+      "files": {
+        "atoms.json": {
+          "rows": null,
+          "sha256": "363f2251a790e00e7d8245b09beb9f10fbfdb44105cb6194d30c046435326001"
+        },
+        "brand_index.csv": {
+          "rows": 1779,
+          "sha256": "aaa6fbd5c542f3a75b891097ee33e095ee7635d799ed2ac55a83ed7cd1037ce6"
+        },
+        "canary.json": {
+          "rows": null,
+          "sha256": "a4598c0d48a6e43904b0e9f6bb14e36c9507895bf9a03e3e185c08c3b78580e4"
+        },
+        "claims.csv": {
+          "rows": 15442,
+          "sha256": "172e4e3dc10f860ede3795b2dbade7196debffc4e5f25ffd166bbd64f9d15725"
+        },
+        "cohort_manifest.json": {
+          "rows": null,
+          "sha256": "dfff5c8ad1460722c1da0dfc44218688a6a6b8dfeab66904c9f4fe868e1445f3"
+        },
+        "composite.csv": {
+          "rows": 13330,
+          "sha256": "faa6f7aaff8f1a1f26756667f27b00b237a0e94355385a5e63f49d52cffca544"
+        },
+        "data-dictionary.json": {
+          "rows": null,
+          "sha256": "7e153646d069b05c6175a2f4af1d593e1d01a2a5538b68b3099984bb095bdb95"
+        },
+        "entities.csv": {
+          "rows": 17057,
+          "sha256": "a3008a06c9efeb24d1fa39b66ee5b2ebafee4e0be1266ff5bf7886b29dec09c7"
+        },
+        "evidence-changes.json": {
+          "rows": null,
+          "sha256": "8d8764dffec7cfaa2b8cc5d0eea8c440e197a435e1a2fd1681447f42c3d2064c"
+        },
+        "evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "c16f2b6440903cbbf81839120cfc500d13073ce7948cbdb1c24c49cfdc2def62"
+        },
+        "go-links.json": {
+          "rows": null,
+          "sha256": "76d401d1902d9fe84db70a3c8d5e2d32ee25dc2b1a7e5376be20b3641e3aa5a6"
+        },
+        "identity-merges.json": {
+          "rows": null,
+          "sha256": "4a0bddaf8fb000af48bdc58e72c76d1cef19eeea7773786827652af3738494b2"
+        },
+        "label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "fd6a91937cf354c8d28acbc6aa6b7c14a6fc7e3d9888a03854165008ba628f0d"
+        },
+        "label_versions.csv": {
+          "rows": 17014,
+          "sha256": "8d279385c96c11a55276a3e01a54e3486e7e91115425a054aa2b560c0cca650a"
+        },
+        "licensed/label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "fd6a91937cf354c8d28acbc6aa6b7c14a6fc7e3d9888a03854165008ba628f0d"
+        },
+        "licensed/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "4bbdb827c10c97fa95952f435688d2486d1f788cdc5f195eafe5a14bbfcfabd2"
+        },
+        "licensed/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "5b4481fa94c8c7d45f50a576cf9d8d5a4fe0bcad3126deaf70518552b472053f"
+        },
+        "measurand_catalog.json": {
+          "rows": null,
+          "sha256": "30090f32b04c5147cd6a41299be7425506d35ef1b36d5c3a5cf33f603fb43185"
+        },
+        "measurements.csv": {
+          "rows": 11,
+          "sha256": "2c51ee6d9235d16efd8a7a0c639a270275844fdc9ee69e252b166eaa50344a20"
+        },
+        "methodology.json": {
+          "rows": null,
+          "sha256": "aaa47c22277bd1f2b2ec495a519a11fc88467a7b77b79ddf9cda60c19379863f"
+        },
+        "organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "19dfbc37af51807a127cab1061cc6e5c62c45af593b84da638d5bf4a6dd5764d"
+        },
+        "prices.csv": {
+          "rows": 58,
+          "sha256": "f9a662b77225415655714f6aa30cf16315cb6674d1260c16ea202357edced8d4"
+        },
+        "public/atoms.json": {
+          "rows": null,
+          "sha256": "363f2251a790e00e7d8245b09beb9f10fbfdb44105cb6194d30c046435326001"
+        },
+        "public/brand_index.csv": {
+          "rows": 1779,
+          "sha256": "aaa6fbd5c542f3a75b891097ee33e095ee7635d799ed2ac55a83ed7cd1037ce6"
+        },
+        "public/brand_index.json": {
+          "rows": null,
+          "sha256": "4c8243f5830e3738beec6684413c1d9181fa0297c37f674455a377657866a5ad"
+        },
+        "public/claims.csv": {
+          "rows": 15442,
+          "sha256": "172e4e3dc10f860ede3795b2dbade7196debffc4e5f25ffd166bbd64f9d15725"
+        },
+        "public/claims.json": {
+          "rows": null,
+          "sha256": "b200a1876ef9fac418df57fb8e7b5e1bf9cf3eec65dc5982cb400b16986be7e7"
+        },
+        "public/cohort_manifest.json": {
+          "rows": null,
+          "sha256": "dfff5c8ad1460722c1da0dfc44218688a6a6b8dfeab66904c9f4fe868e1445f3"
+        },
+        "public/composite.csv": {
+          "rows": 13330,
+          "sha256": "faa6f7aaff8f1a1f26756667f27b00b237a0e94355385a5e63f49d52cffca544"
+        },
+        "public/composite.json": {
+          "rows": null,
+          "sha256": "e7b22fc6cf36411517541e81bb5d7aebc220e52bd62c72a7d3b828831f2d54e3"
+        },
+        "public/data-dictionary.json": {
+          "rows": null,
+          "sha256": "7e153646d069b05c6175a2f4af1d593e1d01a2a5538b68b3099984bb095bdb95"
+        },
+        "public/entities.csv": {
+          "rows": 17057,
+          "sha256": "a3008a06c9efeb24d1fa39b66ee5b2ebafee4e0be1266ff5bf7886b29dec09c7"
+        },
+        "public/entities.json": {
+          "rows": null,
+          "sha256": "1596d59358752a760529ca16774e790ec13710c56145a0d1655476085a981cc5"
+        },
+        "public/evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "c16f2b6440903cbbf81839120cfc500d13073ce7948cbdb1c24c49cfdc2def62"
+        },
+        "public/evidence_ledger.json": {
+          "rows": null,
+          "sha256": "f10c8ec56f32cefa222cdc4aa7c8111dcdd71b391f461cbadb357741b668088f"
+        },
+        "public/label_versions.csv": {
+          "rows": 17014,
+          "sha256": "683616eb785a9d32931ffb1b41ac2ba9dfbff77472c97a9bdf14cb71f044f7be"
+        },
+        "public/label_versions.json": {
+          "rows": null,
+          "sha256": "0485afc55d4d3a0b6b896171c7f6844a08e19a967552903770cca2a464aaa259"
+        },
+        "public/measurand_catalog.json": {
+          "rows": null,
+          "sha256": "30090f32b04c5147cd6a41299be7425506d35ef1b36d5c3a5cf33f603fb43185"
+        },
+        "public/measurements.csv": {
+          "rows": 11,
+          "sha256": "2c51ee6d9235d16efd8a7a0c639a270275844fdc9ee69e252b166eaa50344a20"
+        },
+        "public/measurements.json": {
+          "rows": null,
+          "sha256": "52c65af875bfdc51e11fb2e78ba9d91bf4da8cde161ab586e76adc2e43ee9c62"
+        },
+        "public/methodology.json": {
+          "rows": null,
+          "sha256": "aaa47c22277bd1f2b2ec495a519a11fc88467a7b77b79ddf9cda60c19379863f"
+        },
+        "public/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "80ff84597f007971d69b103f7dfcbd091095b5655200251f9b29fbdc211779ef"
+        },
+        "public/organism_rows.json": {
+          "rows": null,
+          "sha256": "60699dc2ff2db29b24bdc38ca440bf0d783b330239af148729fe5fe237df4b2a"
+        },
+        "public/pages-brand.json": {
+          "rows": null,
+          "sha256": "df8e54e8489cbcc81182e3d0af124c98203c758849a2cc8887a1b6b2390da250"
+        },
+        "public/pages-commercial-index.json": {
+          "rows": null,
+          "sha256": "8603ddeb1f88da74781f1781cdde5ff2a810125b302bd10ebffa68ad3251fdaa"
+        },
+        "public/pages-comparison.json": {
+          "rows": null,
+          "sha256": "b2bc197a39a0c8aa323cb52a83ba6ee119e6e3b84e9adfcd16b52918140ddb1f"
+        },
+        "public/pages-editorial.json": {
+          "rows": null,
+          "sha256": "d17b111995020477595ac223dbd52972312d5ec77d01d2bcaaa935c1bcaea7c7"
+        },
+        "public/pages-entity-index.json": {
+          "rows": null,
+          "sha256": "2d8f7023e9b5105544cd6ae066a09528955015c2e39f4aae4773863faca5bcda"
+        },
+        "public/pages-entity.json": {
+          "rows": null,
+          "sha256": "02f2bb2785f120c49bdf5355b2b9f4b42a3fd1b0aa18232b1aded17a1777315a"
+        },
+        "public/pages-hub.json": {
+          "rows": null,
+          "sha256": "cb0aa5bd7c893297144f6a62e46b3ed165ad1b0050606bfbd7a116b58df0fc3c"
+        },
+        "public/pages-measurement.json": {
+          "rows": null,
+          "sha256": "f6fa5318d61b42e2762a49c690c2ab4f1e31ba3070ecf6afde9a9616d19744fc"
+        },
+        "public/pages-product.json": {
+          "rows": null,
+          "sha256": "608757c18e0c6ffc62da78348f985c32fb8f7b120d7411745d7a219013df4b22"
+        },
+        "public/pages-report.json": {
+          "rows": null,
+          "sha256": "27ddd2f3aa59c9911b5627e5b0433b344d2be53689104d32377755f5e1cc0917"
+        },
+        "public/pages-tool.json": {
+          "rows": null,
+          "sha256": "f65a3b221ab8bb742c4a3c064a4ac855dbcd065cdbf0a88df39f5c03575d64d4"
+        },
+        "public/prices.csv": {
+          "rows": 58,
+          "sha256": "f9a662b77225415655714f6aa30cf16315cb6674d1260c16ea202357edced8d4"
+        },
+        "public/prices.json": {
+          "rows": null,
+          "sha256": "2cd2b4140c9a2cddcf9da9e94c023f7416fd085921b259fc232bb05b32717258"
+        },
+        "public/review_panels.csv": {
+          "rows": 54,
+          "sha256": "1441f9c922db27b34c3f0434332ae0e42e995f6b7236b13948698f8e998d2235"
+        },
+        "public/review_panels.json": {
+          "rows": null,
+          "sha256": "170d57dff85a8391805849b67454b3ba3eaa8e28252261b99ca97b99cf1e7062"
+        },
+        "public/rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "public/site-pages.json": {
+          "rows": null,
+          "sha256": "ee51cfe2e066268b89279c8c875422c1fdc78b6aac20a0c860d9c887b26d1b6e"
+        },
+        "public/sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "f41a5e6c5df1515a4dd8eda4bbedaaff3b982f683d680b0939308c52059a652e"
+        },
+        "public/sku_evidence.json": {
+          "rows": null,
+          "sha256": "68bc881cb119426506f67d6b98f54399252321a594eec6d1c14d258862c82f21"
+        },
+        "public/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "cbe015c2caad08da00877fef8fbff86f42881ad161b6c885b73760bcfcdc0139"
+        },
+        "public/synonyms.json": {
+          "rows": null,
+          "sha256": "966483e8552391ebdc4720cc4fa2dd74786a3b3a4b7337961f9d721c1a06bc89"
+        },
+        "review_panels.csv": {
+          "rows": 54,
+          "sha256": "1441f9c922db27b34c3f0434332ae0e42e995f6b7236b13948698f8e998d2235"
+        },
+        "rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "site-pages.json": {
+          "rows": null,
+          "sha256": "eb98edf61343a1e68aacc1543d5299035c0523ad465b4b245949fe8cef70694b"
+        },
+        "sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "f41a5e6c5df1515a4dd8eda4bbedaaff3b982f683d680b0939308c52059a652e"
+        },
+        "synonyms.csv": {
+          "rows": 9224,
+          "sha256": "63ef885dd3a72e0a1689f0a7c4844fad283aefd97559992fdd0cb8187a7ffb30"
+        },
+        "w0-joint-table.md": {
+          "rows": null,
+          "sha256": "5589ddc9a698ff9c4edb8488499519638a06fa35843f4cf1a2337bbd33ede2c2"
+        }
+      },
+      "generated_at": "2026-09-20T00:00:00Z",
+      "page_count": 3161,
+      "source_sha256": "cdfa95cd5c365e2c1d502bd10a979a96161d1d5bf35fc6474826098012425ffe"
+    },
+    {
+      "build_no": 14,
+      "files": {
+        "atoms.json": {
+          "rows": null,
+          "sha256": "d8ce86fe6b1aca958844f3d6c5f6942421c85a5c2ccbae023e9f9fc885ee0865"
+        },
+        "brand_index.csv": {
+          "rows": 1779,
+          "sha256": "3be5c9183dc393abb4a64cd5aff9bc788d675cd409d3cc96019869f4e56ea1c0"
+        },
+        "canary.json": {
+          "rows": null,
+          "sha256": "7f759e9aba1a9eb9a4d22663a14017840a043bf4e20567852e7f6ec2ecb55b6b"
+        },
+        "claims.csv": {
+          "rows": 15442,
+          "sha256": "37b63e1c50a784c7ed7a362aed43c00deed4b6d4396eb5d210f0f12af14faedf"
+        },
+        "cohort_manifest.json": {
+          "rows": null,
+          "sha256": "a7e01d9de341492bcf82df3c4c9362f9c1a96a009e6feb1155bc204ed34e70aa"
+        },
+        "composite.csv": {
+          "rows": 13330,
+          "sha256": "c05ab351b97cad67dbcc3fa1039d11b9f84be310be5f9a28958ba8b567ca3ee5"
+        },
+        "data-dictionary.json": {
+          "rows": null,
+          "sha256": "823bc5c3f317fba05a087e1d101e495cd09096c58c62650517842e860b79e762"
+        },
+        "entities.csv": {
+          "rows": 17057,
+          "sha256": "43cdf20622f29bfe9b6ddef02993032b21ab8e3ef1dd8935041527ea6026e0a3"
+        },
+        "evidence-changes.json": {
+          "rows": null,
+          "sha256": "8d8764dffec7cfaa2b8cc5d0eea8c440e197a435e1a2fd1681447f42c3d2064c"
+        },
+        "evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "e7c722a406b015afb9268eea0660727787da45c638ffd6af4b824a53247ea7ed"
+        },
+        "go-links.json": {
+          "rows": null,
+          "sha256": "aab887e16d477586d1510d447abb0089bba8b7bbbe6fc85d7d63ac5521f971f8"
+        },
+        "identity-merges.json": {
+          "rows": null,
+          "sha256": "e5a95a62da0e62c1db834b287021c1480188ece29b3c0a8fc8670ab11cdc4618"
+        },
+        "label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "1b2f53220408141b89fb618c6a91ee381bbcbbe2c52a201b53fdebea402b1a35"
+        },
+        "label_versions.csv": {
+          "rows": 17014,
+          "sha256": "b9ecb93d7d0273d765ee989baf01a7d025294ac0aab23d55732027416054cab5"
+        },
+        "licensed/label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "1b2f53220408141b89fb618c6a91ee381bbcbbe2c52a201b53fdebea402b1a35"
+        },
+        "licensed/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "69b32043ea5cc6f1c71d73493c9dd3a54931581a08176039c97e396568e97125"
+        },
+        "licensed/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "b85057d9166ebe3cdeef532b382bf4a8321cf275ee196fa352de16be720040b8"
+        },
+        "measurand_catalog.json": {
+          "rows": null,
+          "sha256": "506fc8d2d843f353dd3e6553edcff69bc7b216dc7929ae9cb887cbd4e710e57e"
+        },
+        "measurements.csv": {
+          "rows": 11,
+          "sha256": "5d37c063362bbdf7d8d30bbb68246cba406baa890e65a75ee52022b1bc23858d"
+        },
+        "methodology.json": {
+          "rows": null,
+          "sha256": "4d88a8cd445a2d88e5f4b2ae0c22a2666bb1f53ee7a02bad7a8bafefedd9351e"
+        },
+        "organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "24796cc23d036eff421446d21ef917938697ac438fced9169156b5d489d1deb2"
+        },
+        "prices.csv": {
+          "rows": 58,
+          "sha256": "7c50b1c6b825a2c5ab9d1df7dd469b2a9dd1d17e6137ffb9327322c20fea32c4"
+        },
+        "public/atoms.json": {
+          "rows": null,
+          "sha256": "d8ce86fe6b1aca958844f3d6c5f6942421c85a5c2ccbae023e9f9fc885ee0865"
+        },
+        "public/brand_index.csv": {
+          "rows": 1779,
+          "sha256": "3be5c9183dc393abb4a64cd5aff9bc788d675cd409d3cc96019869f4e56ea1c0"
+        },
+        "public/brand_index.json": {
+          "rows": null,
+          "sha256": "9060e03a0b0f0c0b1ed66196ebc0ab9f20535be557a159b31eee56b9c352e396"
+        },
+        "public/claims.csv": {
+          "rows": 15442,
+          "sha256": "37b63e1c50a784c7ed7a362aed43c00deed4b6d4396eb5d210f0f12af14faedf"
+        },
+        "public/claims.json": {
+          "rows": null,
+          "sha256": "51cad6f41b03e76ef983285fe07a9896c7271b04d046dc5845d476623d6ac5bb"
+        },
+        "public/cohort_manifest.json": {
+          "rows": null,
+          "sha256": "a7e01d9de341492bcf82df3c4c9362f9c1a96a009e6feb1155bc204ed34e70aa"
+        },
+        "public/composite.csv": {
+          "rows": 13330,
+          "sha256": "c05ab351b97cad67dbcc3fa1039d11b9f84be310be5f9a28958ba8b567ca3ee5"
+        },
+        "public/composite.json": {
+          "rows": null,
+          "sha256": "cb3fd1c1172611bd337e8eb079fb530deb4641bdf916e7c9ec68c5b3363abaf9"
+        },
+        "public/data-dictionary.json": {
+          "rows": null,
+          "sha256": "823bc5c3f317fba05a087e1d101e495cd09096c58c62650517842e860b79e762"
+        },
+        "public/entities.csv": {
+          "rows": 17057,
+          "sha256": "43cdf20622f29bfe9b6ddef02993032b21ab8e3ef1dd8935041527ea6026e0a3"
+        },
+        "public/entities.json": {
+          "rows": null,
+          "sha256": "4eeebf662f380140b5f7e54e99155cb433236045734d0d7e4848363910adfe49"
+        },
+        "public/evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "e7c722a406b015afb9268eea0660727787da45c638ffd6af4b824a53247ea7ed"
+        },
+        "public/evidence_ledger.json": {
+          "rows": null,
+          "sha256": "f19a984931b577330eabf030996a1edd970aea39004a92aa0d7163d80528c71f"
+        },
+        "public/label_versions.csv": {
+          "rows": 17014,
+          "sha256": "31eabc3fe11fa961c7a420f085987f7ca1289584f217fffe074f3923d35e22ce"
+        },
+        "public/label_versions.json": {
+          "rows": null,
+          "sha256": "38035732a5d45e23d3bc6cb6217d2c82e7a970a56d50a475d8ffcaa473f67b72"
+        },
+        "public/measurand_catalog.json": {
+          "rows": null,
+          "sha256": "506fc8d2d843f353dd3e6553edcff69bc7b216dc7929ae9cb887cbd4e710e57e"
+        },
+        "public/measurements.csv": {
+          "rows": 11,
+          "sha256": "5d37c063362bbdf7d8d30bbb68246cba406baa890e65a75ee52022b1bc23858d"
+        },
+        "public/measurements.json": {
+          "rows": null,
+          "sha256": "0128079a507fb77ada38e97b590b9b40f3b132e38dcb7cadf668e1cf07694e48"
+        },
+        "public/methodology.json": {
+          "rows": null,
+          "sha256": "4d88a8cd445a2d88e5f4b2ae0c22a2666bb1f53ee7a02bad7a8bafefedd9351e"
+        },
+        "public/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "a1bfadc4c3d1855d7b804def618b2ef70df2bdb48ceede6f8ca90168a9c6847a"
+        },
+        "public/organism_rows.json": {
+          "rows": null,
+          "sha256": "cc5dd00da3868b40bd731417a0482ea436490c9f9c14fc01f54d9e97618ebdfe"
+        },
+        "public/pages-brand.json": {
+          "rows": null,
+          "sha256": "f1fab7070a3db043101c6cc8c3c8a88e667a54c786658bef4a76531d1e2a40a3"
+        },
+        "public/pages-commercial-index.json": {
+          "rows": null,
+          "sha256": "b99a607a8deb520b63656d767bfd78cfcfb08bebbfc33b80007cd34a0f7d90d0"
+        },
+        "public/pages-comparison.json": {
+          "rows": null,
+          "sha256": "fbbea32949f9b31b82f375676139c04daab6dd91d74fa826c5c89637e7104d2a"
+        },
+        "public/pages-editorial.json": {
+          "rows": null,
+          "sha256": "4cd3bfdf4f628ca872a4d98538a986e4ff19b49d2cf35011ee5833d71340c156"
+        },
+        "public/pages-entity-index.json": {
+          "rows": null,
+          "sha256": "ddc1ff044a1fbcfbefa5a254ff003e38cdc74c33ef3ddc1194f60fbf69cd882a"
+        },
+        "public/pages-entity.json": {
+          "rows": null,
+          "sha256": "ab3321162e616d19a05c67793bc3120e522f027ccf7637c1a77fd6f8c6c17177"
+        },
+        "public/pages-hub.json": {
+          "rows": null,
+          "sha256": "eeff20996943eeb532ab5d47cb14048028f0e8804c8fb20077c1f7e546f456f3"
+        },
+        "public/pages-measurement.json": {
+          "rows": null,
+          "sha256": "e5902c5eac21f544ef6b5a82176bf6c2dd378b42353491e672d4baa2ff0a949c"
+        },
+        "public/pages-product.json": {
+          "rows": null,
+          "sha256": "c37f2d6d925968b0128c92d3c5c246a90334f6cc208e76cfb5f190e7f491eba8"
+        },
+        "public/pages-report.json": {
+          "rows": null,
+          "sha256": "685acce35200c8c25b852f20cde1c1de291d97f18e75bca9dbb3dadcaf55a8f7"
+        },
+        "public/pages-tool.json": {
+          "rows": null,
+          "sha256": "2f187f4d60e4005942301fb79af85eaa515ba2cd92db777475dcc22017c71827"
+        },
+        "public/prices.csv": {
+          "rows": 58,
+          "sha256": "7c50b1c6b825a2c5ab9d1df7dd469b2a9dd1d17e6137ffb9327322c20fea32c4"
+        },
+        "public/prices.json": {
+          "rows": null,
+          "sha256": "b874c3f5c91a27c3d15f0e6a09fd5d925509c7b3d1fa85c84d560b02923808ca"
+        },
+        "public/review_panels.csv": {
+          "rows": 54,
+          "sha256": "3e704148a61b3788fdf81744f0da428dc23536eabf9a8bae4f1d9e9862f8c9a9"
+        },
+        "public/review_panels.json": {
+          "rows": null,
+          "sha256": "9e8c055e51270d70869f91516fcbb55393368a1e7562d105c98a5f98f14307ae"
+        },
+        "public/rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "public/site-pages.json": {
+          "rows": null,
+          "sha256": "d55f12e891c0a535893f779fa0c9ee58e7c03691d4e5886a3d213501cf04db1a"
+        },
+        "public/sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "ef22f5e991721d6c1b31c57671c3a2b0bf2901188f044824eb8d858faf3edfe9"
+        },
+        "public/sku_evidence.json": {
+          "rows": null,
+          "sha256": "30869ec138e0d186af9a3f6a96b8f414d3e8e1c06fbb4d88146a83c35e311aeb"
+        },
+        "public/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "bc2d7992eb9f9e365a3b96823a291fd318ec08a239b2d813c761d43d1b2130ac"
+        },
+        "public/synonyms.json": {
+          "rows": null,
+          "sha256": "3108815b5dbe71ba15659298420e511e76dd3ce9d61f3bae8f56feb8360ad108"
+        },
+        "review_panels.csv": {
+          "rows": 54,
+          "sha256": "3e704148a61b3788fdf81744f0da428dc23536eabf9a8bae4f1d9e9862f8c9a9"
+        },
+        "rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "site-pages.json": {
+          "rows": null,
+          "sha256": "4d8704709833baa64c52c9a8e1cb2e32e950360233b83b1db02df5594ec7cf3e"
+        },
+        "sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "ef22f5e991721d6c1b31c57671c3a2b0bf2901188f044824eb8d858faf3edfe9"
+        },
+        "synonyms.csv": {
+          "rows": 9224,
+          "sha256": "800476466a34daab7470b697eca1789ea3c74646aa962ce9c265d78db694ffc5"
+        },
+        "w0-joint-table.md": {
+          "rows": null,
+          "sha256": "503f3bd7ee58baf615bccbfc1a517b7ecff297a7dc20fc0f5d0cff43cc625ec2"
+        }
+      },
+      "generated_at": "2026-09-20T00:00:00Z",
+      "page_count": 3161,
+      "source_sha256": "2caa50adb63ba5d675be5de37a30797cd1ad3687dd9d232c22e3368d4310a07d"
+    },
+    {
+      "build_no": 15,
+      "files": {
+        "atoms.json": {
+          "rows": null,
+          "sha256": "d11589a95de2f280a5db70ead191df75a2820e161ec47d0046d0e724ad98932b"
+        },
+        "brand_index.csv": {
+          "rows": 1779,
+          "sha256": "d8ab2d3770bbdbc6f4c8ac20aee73e0cc07f085af073a9e545e4aa9cd8832bf4"
+        },
+        "canary.json": {
+          "rows": null,
+          "sha256": "293d355c9395e1556674a8567e9a45a153a6f6314f33e64c1a345a269f3e492d"
+        },
+        "claims.csv": {
+          "rows": 15435,
+          "sha256": "7744c386c74fdbf5d1ebb305d924e2d8cb1f80e4a7f085270daf88c9e93ad101"
+        },
+        "cohort_manifest.json": {
+          "rows": null,
+          "sha256": "8e945f8582898ade7a1f3ed2860e5fc47e77c98f810e9d5bcde75a1cbf0146e5"
+        },
+        "composite.csv": {
+          "rows": 13330,
+          "sha256": "aef6e8236b719b54203eae7b747e7a829171aa1dba5689b02afcfc9197360cb7"
+        },
+        "data-dictionary.json": {
+          "rows": null,
+          "sha256": "0e70ac8b61a316a229bb3266add8544ccc87fcda08d9ad2f09291b26f4bb5f48"
+        },
+        "entities.csv": {
+          "rows": 17057,
+          "sha256": "c84c9113ef9560b1731ead96c601f519fc75364ae9bb1689b7835985d5abd434"
+        },
+        "evidence-changes.json": {
+          "rows": null,
+          "sha256": "8d8764dffec7cfaa2b8cc5d0eea8c440e197a435e1a2fd1681447f42c3d2064c"
+        },
+        "evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "e27ea5f75d9c1e772567737d17f8c8afe5a2dac0b2bb95fb61446e1a6a3a01c7"
+        },
+        "go-links.json": {
+          "rows": null,
+          "sha256": "2813ab23001c8e9c5ad1b10d916c3df4b2c17135b71840c1fe4004cf943b0c78"
+        },
+        "identity-merges.json": {
+          "rows": null,
+          "sha256": "faaf82097e00d6a5b3ba5faf43605993235e6c6528e38a88fa3e42345a12b33d"
+        },
+        "label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "e5ca792b21aeab1f25c7b6d897f47b1e859b1a1be0ba0a15c6a9e3b1769dcb7c"
+        },
+        "label_versions.csv": {
+          "rows": 17014,
+          "sha256": "1be265b22311c184dcfd58fd2116c0f6a1e7b1955028744298dbb3c3aa2c90a3"
+        },
+        "licensed/label_version_edges.csv": {
+          "rows": 12359,
+          "sha256": "e5ca792b21aeab1f25c7b6d897f47b1e859b1a1be0ba0a15c6a9e3b1769dcb7c"
+        },
+        "licensed/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "20732a2523ab720e7017f855265f23b6701ef3a669f7da55096928656ce82ed0"
+        },
+        "licensed/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "4c86da1594f85bb8a2c756e84ea1f91e021e554ddf8b1b7316cb2da67748f4dc"
+        },
+        "measurand_catalog.json": {
+          "rows": null,
+          "sha256": "bb6d118561c9174a5d467c1e2a0b527e049c4aea82eb4fb209f0575ab9dabbe7"
+        },
+        "measurements.csv": {
+          "rows": 11,
+          "sha256": "bd10a5c6135f3703dbddcf66a560946e2274f2e7deaade60380d50c0caa930d2"
+        },
+        "methodology.json": {
+          "rows": null,
+          "sha256": "b1405006a6e5ffa63a3a823b952816433a34ec874f49a32a0b5fba073b95b523"
+        },
+        "organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "045328e7826ccbb46ffee4a4bd425c78c7963cddac6d619b9c9edd1d57785fbe"
+        },
+        "prices.csv": {
+          "rows": 58,
+          "sha256": "120d2c778f0c5879f2af1b92fdd4493307c8ca2ffd56030f94705962ec97ef7e"
+        },
+        "public/atoms.json": {
+          "rows": null,
+          "sha256": "d11589a95de2f280a5db70ead191df75a2820e161ec47d0046d0e724ad98932b"
+        },
+        "public/brand_index.csv": {
+          "rows": 1779,
+          "sha256": "d8ab2d3770bbdbc6f4c8ac20aee73e0cc07f085af073a9e545e4aa9cd8832bf4"
+        },
+        "public/brand_index.json": {
+          "rows": null,
+          "sha256": "34c1523040c894774d555ce9db31456e19bfb5f45476c6619e807e295fb01c11"
+        },
+        "public/claims.csv": {
+          "rows": 15435,
+          "sha256": "7744c386c74fdbf5d1ebb305d924e2d8cb1f80e4a7f085270daf88c9e93ad101"
+        },
+        "public/claims.json": {
+          "rows": null,
+          "sha256": "4dcee613f33dbb17c7a70d7a68b9a25930c079dc78675bd4707a8e3ae041d34c"
+        },
+        "public/cohort_manifest.json": {
+          "rows": null,
+          "sha256": "8e945f8582898ade7a1f3ed2860e5fc47e77c98f810e9d5bcde75a1cbf0146e5"
+        },
+        "public/composite.csv": {
+          "rows": 13330,
+          "sha256": "aef6e8236b719b54203eae7b747e7a829171aa1dba5689b02afcfc9197360cb7"
+        },
+        "public/composite.json": {
+          "rows": null,
+          "sha256": "a5ae9bda36e9abeea6d7fb4e2654a29ffbd63fc8969e16d6a8143123948e327a"
+        },
+        "public/data-dictionary.json": {
+          "rows": null,
+          "sha256": "0e70ac8b61a316a229bb3266add8544ccc87fcda08d9ad2f09291b26f4bb5f48"
+        },
+        "public/entities.csv": {
+          "rows": 17057,
+          "sha256": "c84c9113ef9560b1731ead96c601f519fc75364ae9bb1689b7835985d5abd434"
+        },
+        "public/entities.json": {
+          "rows": null,
+          "sha256": "afa4b09f29e5acce0230bd7a141f727593ea025b473217c4d51435daa9d2a164"
+        },
+        "public/evidence_ledger.csv": {
+          "rows": 3148,
+          "sha256": "e27ea5f75d9c1e772567737d17f8c8afe5a2dac0b2bb95fb61446e1a6a3a01c7"
+        },
+        "public/evidence_ledger.json": {
+          "rows": null,
+          "sha256": "9497560269b007ab3dc0d148b235966a76f9872636747886f4f615138e96ed13"
+        },
+        "public/label_versions.csv": {
+          "rows": 17014,
+          "sha256": "3676ad88fc8715000200b6f0cd97a178584baac707aef49c89a57ee1f491a820"
+        },
+        "public/label_versions.json": {
+          "rows": null,
+          "sha256": "34e96c5f344493f2a42dbcbaf66599c9c150246f383cf500986e38994ff29648"
+        },
+        "public/measurand_catalog.json": {
+          "rows": null,
+          "sha256": "bb6d118561c9174a5d467c1e2a0b527e049c4aea82eb4fb209f0575ab9dabbe7"
+        },
+        "public/measurements.csv": {
+          "rows": 11,
+          "sha256": "bd10a5c6135f3703dbddcf66a560946e2274f2e7deaade60380d50c0caa930d2"
+        },
+        "public/measurements.json": {
+          "rows": null,
+          "sha256": "4d9461dbd22a53a37dbef067d9c32641331d4abdccfcb0ed4641a57fac00d96a"
+        },
+        "public/methodology.json": {
+          "rows": null,
+          "sha256": "b1405006a6e5ffa63a3a823b952816433a34ec874f49a32a0b5fba073b95b523"
+        },
+        "public/organism_rows.csv": {
+          "rows": 25904,
+          "sha256": "1cf1f61c82c0966188dd381f3d784bb0673937ccd8941af9191961c869e17dcf"
+        },
+        "public/organism_rows.json": {
+          "rows": null,
+          "sha256": "d6216036dcc237f7b6d6915ffb805c9cd4a4af5865e8ffe63de22a3934be555a"
+        },
+        "public/pages-brand.json": {
+          "rows": null,
+          "sha256": "253724bd0937e7e7ecdb733b2fbb190d62e4479b4fdc977864047b775067e6fe"
+        },
+        "public/pages-commercial-index.json": {
+          "rows": null,
+          "sha256": "10ddb4514e24c6c5dcc75ca33b239ae83a8d236db0745a6e3f3213889d3d84b6"
+        },
+        "public/pages-comparison.json": {
+          "rows": null,
+          "sha256": "1045aad951fa4285569c65caf09d7d53b79f73eca868d195d185afd78fddd76b"
+        },
+        "public/pages-editorial.json": {
+          "rows": null,
+          "sha256": "e9e2882cd13125c75f801ebf17275d5e988a1290e39968bcf43a4b7d72d53b26"
+        },
+        "public/pages-entity-index.json": {
+          "rows": null,
+          "sha256": "70d8032ac5277181b4e74a83687238f48500b1d411116d01c1588201e444bc24"
+        },
+        "public/pages-entity.json": {
+          "rows": null,
+          "sha256": "7132cb04887b4bc7e5d98285916d60c721cc6aad4f667f4d38bdabb72a3d010a"
+        },
+        "public/pages-hub.json": {
+          "rows": null,
+          "sha256": "8afc75925fe4242ed7244fdcf3aacbb8caff92bb8667de81b3ebf4c19040b44f"
+        },
+        "public/pages-measurement.json": {
+          "rows": null,
+          "sha256": "e807e7d6d80a7061b58fd842b09a568ff948f29626acf5adc9e093de49f3768e"
+        },
+        "public/pages-product.json": {
+          "rows": null,
+          "sha256": "1c9367bd404973f1f76d752046d86010b4fdcf8572995c95146fc0443e85a861"
+        },
+        "public/pages-report.json": {
+          "rows": null,
+          "sha256": "3d527da1c60b4251fff48b11cef6ca52a2cb1c8c93bd34c74270578d17663b8c"
+        },
+        "public/pages-tool.json": {
+          "rows": null,
+          "sha256": "33e8c07cb38f31e0aafdf48c9b91065e0b5417ed0856fa15d18956c8e5806c33"
+        },
+        "public/prices.csv": {
+          "rows": 58,
+          "sha256": "120d2c778f0c5879f2af1b92fdd4493307c8ca2ffd56030f94705962ec97ef7e"
+        },
+        "public/prices.json": {
+          "rows": null,
+          "sha256": "5a37e35b3e694987fe78b217a6909b34897ac89eb7f68ffbab9dab4966a34a12"
+        },
+        "public/review_panels.csv": {
+          "rows": 54,
+          "sha256": "de62e82bc4a24d606e300c79d560f29674c6e5e176e990f3899bb04adc640686"
+        },
+        "public/review_panels.json": {
+          "rows": null,
+          "sha256": "f664a55bde665473848223508c2b26ad3b5d2312ffd8b8afc980d7799c3ae659"
+        },
+        "public/rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "public/site-pages.json": {
+          "rows": null,
+          "sha256": "7bb4a9624b8aab85a46b97b2c649b73fcf9b2f65f3de373fcb6177dd5f785bc8"
+        },
+        "public/sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "acf684e0c5c1dfe4a7e6afd500044b9fac4ba2198cc474d220f7f720de91c973"
+        },
+        "public/sku_evidence.json": {
+          "rows": null,
+          "sha256": "8ac8e8e64c8323c5be84284edbd631aacd4ff5d9e9606deb922f52baab76d121"
+        },
+        "public/synonyms.csv": {
+          "rows": 9224,
+          "sha256": "25c4172ce06e643d25f2ef78ecfe7b6bb5ed1e1fcad8310112d20475a96d12ed"
+        },
+        "public/synonyms.json": {
+          "rows": null,
+          "sha256": "1a1dfe75d1806febe9987de640c581160d434538e703d01fb37dad3721254e11"
+        },
+        "review_panels.csv": {
+          "rows": 54,
+          "sha256": "de62e82bc4a24d606e300c79d560f29674c6e5e176e990f3899bb04adc640686"
+        },
+        "rights_matrix.json": {
+          "rows": null,
+          "sha256": "0fdf5b614fe8edf8622f2f164560449575fadbff1c02fd3d793ca07454a475a0"
+        },
+        "site-pages.json": {
+          "rows": null,
+          "sha256": "960698c9c41bda31d823fb98b5d20939de97dbd6ffd768a527aaf488f0e141a6"
+        },
+        "sku_evidence.csv": {
+          "rows": 13330,
+          "sha256": "acf684e0c5c1dfe4a7e6afd500044b9fac4ba2198cc474d220f7f720de91c973"
+        },
+        "synonyms.csv": {
+          "rows": 9224,
+          "sha256": "3cbe66c9471a362448e4e7191a8f18e72a4be94cf5bd855172309d4db8d8a9e5"
+        },
+        "w0-joint-table.md": {
+          "rows": null,
+          "sha256": "81ef7e0032eef0bd31b0cfcbac9a47bded834c015eb9f2fdda098eeddee77df6"
+        }
+      },
+      "generated_at": "2026-09-20T00:00:00Z",
+      "page_count": 3161,
+      "source_sha256": "9bd63ea1f2bb48e19fc97fc973760f9c3a560b1dac21e2fd11c9560e6b24e06f"
     }
   ],
-  "cohort_manifest_sha256": "e6ee8b97efa0c5b62c61b77c8762ec255c4bca863ab9d798db083dfd8d620901",
+  "cohort_manifest_sha256": "49b29e6a3850b19f1a05e92070ce91be7510e7a96a93683b830f80f2812ea792",
   "files": {
     "atoms.json": {
       "rows": null,
-      "sha256": "76fd70cb956e8ff959545f330017c3448f6fed63294cf3f342250ba6dccd6e25"
+      "sha256": "d11589a95de2f280a5db70ead191df75a2820e161ec47d0046d0e724ad98932b"
     },
     "brand_index.csv": {
       "rows": 1779,
-      "sha256": "3d427f9ca3cd189c78e53b62a28150d0ad06621264d87ec43851a0810bbe6d98"
+      "sha256": "d8ab2d3770bbdbc6f4c8ac20aee73e0cc07f085af073a9e545e4aa9cd8832bf4"
     },
     "canary.json": {
       "rows": null,
-      "sha256": "19e79805781050a6f27937474b856ba2223668921e54ad0e2963d1abce66783d"
+      "sha256": "293d355c9395e1556674a8567e9a45a153a6f6314f33e64c1a345a269f3e492d"
     },
     "claims.csv": {
-      "rows": 15442,
-      "sha256": "c33fbe076b1a3858a85ab1c3fd2015fd689243a58083bc7ef2e3131aa2867a46"
+      "rows": 15435,
+      "sha256": "7744c386c74fdbf5d1ebb305d924e2d8cb1f80e4a7f085270daf88c9e93ad101"
     },
     "cohort_manifest.json": {
       "rows": null,
-      "sha256": "394909fede791d317eb0bfd8f85bda666b965cdd9cb0757928b1180259f8c506"
+      "sha256": "8e945f8582898ade7a1f3ed2860e5fc47e77c98f810e9d5bcde75a1cbf0146e5"
     },
     "composite.csv": {
       "rows": 13330,
-      "sha256": "e401c84ec068f0f66891f903370d00729689c5215b1eaf9211155b74e9d72f4d"
+      "sha256": "aef6e8236b719b54203eae7b747e7a829171aa1dba5689b02afcfc9197360cb7"
     },
     "data-dictionary.json": {
       "rows": null,
-      "sha256": "a3c4da9924f491e42d1419edd201bfbea41204a529e361c4870d236848f95c3e"
+      "sha256": "0e70ac8b61a316a229bb3266add8544ccc87fcda08d9ad2f09291b26f4bb5f48"
     },
     "entities.csv": {
       "rows": 17057,
-      "sha256": "907b2f606e4d821c4f0ac2909f9136ad300b177ed40ed1015f2cc9d1cbe95ae8"
+      "sha256": "c84c9113ef9560b1731ead96c601f519fc75364ae9bb1689b7835985d5abd434"
     },
     "evidence-changes.json": {
       "rows": null,
@@ -1971,199 +4275,199 @@
     },
     "evidence_ledger.csv": {
       "rows": 3148,
-      "sha256": "ddbc35ec92fa9c805709a5d34f0ea615e43376c57934e27e6396dfbd990a69f6"
+      "sha256": "e27ea5f75d9c1e772567737d17f8c8afe5a2dac0b2bb95fb61446e1a6a3a01c7"
     },
     "go-links.json": {
       "rows": null,
-      "sha256": "986174d9c6af6c63d5a1d6eefffc3ccc558b5bdd8c797cfef5960eb6ef15e2db"
+      "sha256": "2813ab23001c8e9c5ad1b10d916c3df4b2c17135b71840c1fe4004cf943b0c78"
     },
     "identity-merges.json": {
       "rows": null,
-      "sha256": "f4f6cf0f9a27f026a85d00ad334c3626c9f080e948b3757fe27501b0be8ac609"
+      "sha256": "faaf82097e00d6a5b3ba5faf43605993235e6c6528e38a88fa3e42345a12b33d"
     },
     "label_version_edges.csv": {
       "rows": 12359,
-      "sha256": "05c6f54c4022e9bd2394442aa888e2550695d2029a351f13393757f83ef9299c"
+      "sha256": "e5ca792b21aeab1f25c7b6d897f47b1e859b1a1be0ba0a15c6a9e3b1769dcb7c"
     },
     "label_versions.csv": {
       "rows": 17014,
-      "sha256": "4c10c2e63f9fea645ae83ea59e6a5da10b0a9dcd6c27a0ba3cece97c900b3c73"
+      "sha256": "1be265b22311c184dcfd58fd2116c0f6a1e7b1955028744298dbb3c3aa2c90a3"
     },
     "licensed/label_version_edges.csv": {
       "rows": 12359,
-      "sha256": "05c6f54c4022e9bd2394442aa888e2550695d2029a351f13393757f83ef9299c"
+      "sha256": "e5ca792b21aeab1f25c7b6d897f47b1e859b1a1be0ba0a15c6a9e3b1769dcb7c"
     },
     "licensed/organism_rows.csv": {
       "rows": 25904,
-      "sha256": "5b5c1fcb2d9a22c10ea56091598a960720864f06a44ba60414ba8d8bb97e449a"
+      "sha256": "20732a2523ab720e7017f855265f23b6701ef3a669f7da55096928656ce82ed0"
     },
     "licensed/synonyms.csv": {
       "rows": 9224,
-      "sha256": "8cb50dd30b2c4a1ebb414332138f3177a48814da439e9a11124e6096640e9715"
+      "sha256": "4c86da1594f85bb8a2c756e84ea1f91e021e554ddf8b1b7316cb2da67748f4dc"
     },
     "measurand_catalog.json": {
       "rows": null,
-      "sha256": "1eda7f24ddc85da33cdc2cca16f39f16c6e3e078f7c3e1a1e447c30834763a02"
+      "sha256": "bb6d118561c9174a5d467c1e2a0b527e049c4aea82eb4fb209f0575ab9dabbe7"
     },
     "measurements.csv": {
       "rows": 11,
-      "sha256": "d7958a75e0caec0f83ccde82719911747f2ab9915c32aa3f8cfe54c38af6c0d6"
+      "sha256": "bd10a5c6135f3703dbddcf66a560946e2274f2e7deaade60380d50c0caa930d2"
     },
     "methodology.json": {
       "rows": null,
-      "sha256": "143c22062b34cd1205ecf603c0cb95497de91ade9abf8ccf552ba1ddd4b04ac3"
+      "sha256": "b1405006a6e5ffa63a3a823b952816433a34ec874f49a32a0b5fba073b95b523"
     },
     "organism_rows.csv": {
       "rows": 25904,
-      "sha256": "2c24b92858c38edda27a72b2cc0064cd7e5f45f3d917422fafba102718b6c0e3"
+      "sha256": "045328e7826ccbb46ffee4a4bd425c78c7963cddac6d619b9c9edd1d57785fbe"
     },
     "prices.csv": {
       "rows": 58,
-      "sha256": "921d7ee0a8936d793a896964b7ae2f3b026533a6f02dc435ef8bd7f0d0f48b8e"
+      "sha256": "120d2c778f0c5879f2af1b92fdd4493307c8ca2ffd56030f94705962ec97ef7e"
     },
     "public/atoms.json": {
       "rows": null,
-      "sha256": "76fd70cb956e8ff959545f330017c3448f6fed63294cf3f342250ba6dccd6e25"
+      "sha256": "d11589a95de2f280a5db70ead191df75a2820e161ec47d0046d0e724ad98932b"
     },
     "public/brand_index.csv": {
       "rows": 1779,
-      "sha256": "3d427f9ca3cd189c78e53b62a28150d0ad06621264d87ec43851a0810bbe6d98"
+      "sha256": "d8ab2d3770bbdbc6f4c8ac20aee73e0cc07f085af073a9e545e4aa9cd8832bf4"
     },
     "public/brand_index.json": {
       "rows": null,
-      "sha256": "e48e8a41f5ec8136daaf51466512f24c5bdc0438202d4beba37334a88170e29f"
+      "sha256": "34c1523040c894774d555ce9db31456e19bfb5f45476c6619e807e295fb01c11"
     },
     "public/claims.csv": {
-      "rows": 15442,
-      "sha256": "c33fbe076b1a3858a85ab1c3fd2015fd689243a58083bc7ef2e3131aa2867a46"
+      "rows": 15435,
+      "sha256": "7744c386c74fdbf5d1ebb305d924e2d8cb1f80e4a7f085270daf88c9e93ad101"
     },
     "public/claims.json": {
       "rows": null,
-      "sha256": "cc5bf7acadfdb8129634c96b62af43e521bc4972095b163f9bcdb5e87507e080"
+      "sha256": "4dcee613f33dbb17c7a70d7a68b9a25930c079dc78675bd4707a8e3ae041d34c"
     },
     "public/cohort_manifest.json": {
       "rows": null,
-      "sha256": "394909fede791d317eb0bfd8f85bda666b965cdd9cb0757928b1180259f8c506"
+      "sha256": "8e945f8582898ade7a1f3ed2860e5fc47e77c98f810e9d5bcde75a1cbf0146e5"
     },
     "public/composite.csv": {
       "rows": 13330,
-      "sha256": "e401c84ec068f0f66891f903370d00729689c5215b1eaf9211155b74e9d72f4d"
+      "sha256": "aef6e8236b719b54203eae7b747e7a829171aa1dba5689b02afcfc9197360cb7"
     },
     "public/composite.json": {
       "rows": null,
-      "sha256": "cc8ec469b3f59d17aa5cf820b573d6aa023a0697c8b46405492c953f4f8e3254"
+      "sha256": "a5ae9bda36e9abeea6d7fb4e2654a29ffbd63fc8969e16d6a8143123948e327a"
     },
     "public/data-dictionary.json": {
       "rows": null,
-      "sha256": "a3c4da9924f491e42d1419edd201bfbea41204a529e361c4870d236848f95c3e"
+      "sha256": "0e70ac8b61a316a229bb3266add8544ccc87fcda08d9ad2f09291b26f4bb5f48"
     },
     "public/entities.csv": {
       "rows": 17057,
-      "sha256": "907b2f606e4d821c4f0ac2909f9136ad300b177ed40ed1015f2cc9d1cbe95ae8"
+      "sha256": "c84c9113ef9560b1731ead96c601f519fc75364ae9bb1689b7835985d5abd434"
     },
     "public/entities.json": {
       "rows": null,
-      "sha256": "5f6d26b86593c9f402b3dd655eac56e4e55b37289db481bb02d8e31eafbbc149"
+      "sha256": "afa4b09f29e5acce0230bd7a141f727593ea025b473217c4d51435daa9d2a164"
     },
     "public/evidence_ledger.csv": {
       "rows": 3148,
-      "sha256": "ddbc35ec92fa9c805709a5d34f0ea615e43376c57934e27e6396dfbd990a69f6"
+      "sha256": "e27ea5f75d9c1e772567737d17f8c8afe5a2dac0b2bb95fb61446e1a6a3a01c7"
     },
     "public/evidence_ledger.json": {
       "rows": null,
-      "sha256": "dceba6d6d9844c3e6f2e3e250b55f91e7ab09683f8595cb1157a9800edff6a1d"
+      "sha256": "9497560269b007ab3dc0d148b235966a76f9872636747886f4f615138e96ed13"
     },
     "public/label_versions.csv": {
       "rows": 17014,
-      "sha256": "2d165fb7939bea494046165f911ac6fe52c0a2ff2a163fb57949e95206f20fc1"
+      "sha256": "3676ad88fc8715000200b6f0cd97a178584baac707aef49c89a57ee1f491a820"
     },
     "public/label_versions.json": {
       "rows": null,
-      "sha256": "3c8c58fa2efc9eb97c75f050b800b150467eca2b1a1679510bc89b668c711adb"
+      "sha256": "34e96c5f344493f2a42dbcbaf66599c9c150246f383cf500986e38994ff29648"
     },
     "public/measurand_catalog.json": {
       "rows": null,
-      "sha256": "1eda7f24ddc85da33cdc2cca16f39f16c6e3e078f7c3e1a1e447c30834763a02"
+      "sha256": "bb6d118561c9174a5d467c1e2a0b527e049c4aea82eb4fb209f0575ab9dabbe7"
     },
     "public/measurements.csv": {
       "rows": 11,
-      "sha256": "d7958a75e0caec0f83ccde82719911747f2ab9915c32aa3f8cfe54c38af6c0d6"
+      "sha256": "bd10a5c6135f3703dbddcf66a560946e2274f2e7deaade60380d50c0caa930d2"
     },
     "public/measurements.json": {
       "rows": null,
-      "sha256": "f00e3337efbf08746168ffa8f1d76df3eaa54d504e1df2bfac698ac86e19bfa8"
+      "sha256": "4d9461dbd22a53a37dbef067d9c32641331d4abdccfcb0ed4641a57fac00d96a"
     },
     "public/methodology.json": {
       "rows": null,
-      "sha256": "143c22062b34cd1205ecf603c0cb95497de91ade9abf8ccf552ba1ddd4b04ac3"
+      "sha256": "b1405006a6e5ffa63a3a823b952816433a34ec874f49a32a0b5fba073b95b523"
     },
     "public/organism_rows.csv": {
       "rows": 25904,
-      "sha256": "93088c3a6010be050029340452a4d9f9aa37139413feb6ae3a1aa04b21ee29b9"
+      "sha256": "1cf1f61c82c0966188dd381f3d784bb0673937ccd8941af9191961c869e17dcf"
     },
     "public/organism_rows.json": {
       "rows": null,
-      "sha256": "453065c2e60ed34c66df1a6fea1eb7766d2da4bbd53b95dc83ee5d2a5418c1ac"
+      "sha256": "d6216036dcc237f7b6d6915ffb805c9cd4a4af5865e8ffe63de22a3934be555a"
     },
     "public/pages-brand.json": {
       "rows": null,
-      "sha256": "cd0919e3e990004a547ef9771d844b9dbe5acce707cc2b02d9c7b7473db4e7a8"
+      "sha256": "253724bd0937e7e7ecdb733b2fbb190d62e4479b4fdc977864047b775067e6fe"
     },
     "public/pages-commercial-index.json": {
       "rows": null,
-      "sha256": "c1676d7324b38a500b83abc44a8225a9bdd2168753168cf2170e48770ed761d0"
+      "sha256": "10ddb4514e24c6c5dcc75ca33b239ae83a8d236db0745a6e3f3213889d3d84b6"
     },
     "public/pages-comparison.json": {
       "rows": null,
-      "sha256": "6db166076e1126f177ba510a829cb523bbc08f69906f84fe4cdf55a96e79dae6"
+      "sha256": "1045aad951fa4285569c65caf09d7d53b79f73eca868d195d185afd78fddd76b"
     },
     "public/pages-editorial.json": {
       "rows": null,
-      "sha256": "677a916362913d13d991bac0bb1e3cba8f77c8cc9e69826377ebf288a8b6c985"
+      "sha256": "e9e2882cd13125c75f801ebf17275d5e988a1290e39968bcf43a4b7d72d53b26"
     },
     "public/pages-entity-index.json": {
       "rows": null,
-      "sha256": "7c9ac87cad49c288edd732bef89db8e516a6cf464cb973b6be69fda0ddc0c882"
+      "sha256": "70d8032ac5277181b4e74a83687238f48500b1d411116d01c1588201e444bc24"
     },
     "public/pages-entity.json": {
       "rows": null,
-      "sha256": "5482034baffc8fe874916013d3b0678e35430f0ed4726646b7b8e1c8fed034b2"
+      "sha256": "7132cb04887b4bc7e5d98285916d60c721cc6aad4f667f4d38bdabb72a3d010a"
     },
     "public/pages-hub.json": {
       "rows": null,
-      "sha256": "586717aec018a557013b6fa61e4eec5c759cc5764d18aac252971c10729aefbe"
+      "sha256": "8afc75925fe4242ed7244fdcf3aacbb8caff92bb8667de81b3ebf4c19040b44f"
     },
     "public/pages-measurement.json": {
       "rows": null,
-      "sha256": "cdb8c92e5b50f6a809e68d83c487162006a5208a10ee7566b96a0168a99e5e2e"
+      "sha256": "e807e7d6d80a7061b58fd842b09a568ff948f29626acf5adc9e093de49f3768e"
     },
     "public/pages-product.json": {
       "rows": null,
-      "sha256": "2f0701a776bb6114ac020acbe628b9a0ab4b69efbdf14a4472495fea0290d4a7"
+      "sha256": "1c9367bd404973f1f76d752046d86010b4fdcf8572995c95146fc0443e85a861"
     },
     "public/pages-report.json": {
       "rows": null,
-      "sha256": "e7e1113d7bc8bb45f6803b727bea0532fb8c87ad11ca46f890ff1b5b2effd690"
+      "sha256": "3d527da1c60b4251fff48b11cef6ca52a2cb1c8c93bd34c74270578d17663b8c"
     },
     "public/pages-tool.json": {
       "rows": null,
-      "sha256": "d03bb10534c43fb17271e404e694d605d38b35c67f053b756f69ed2b94c5770f"
+      "sha256": "33e8c07cb38f31e0aafdf48c9b91065e0b5417ed0856fa15d18956c8e5806c33"
     },
     "public/prices.csv": {
       "rows": 58,
-      "sha256": "921d7ee0a8936d793a896964b7ae2f3b026533a6f02dc435ef8bd7f0d0f48b8e"
+      "sha256": "120d2c778f0c5879f2af1b92fdd4493307c8ca2ffd56030f94705962ec97ef7e"
     },
     "public/prices.json": {
       "rows": null,
-      "sha256": "283824807dc1ae656666ffb3a74e75c7a33d585eb59e47c1b687cffdb2ff1dab"
+      "sha256": "5a37e35b3e694987fe78b217a6909b34897ac89eb7f68ffbab9dab4966a34a12"
     },
     "public/review_panels.csv": {
       "rows": 54,
-      "sha256": "09ff918604fb6f1e33cb739837dac50cc4bbc4eb905c2fabc1d07de7dbc678c8"
+      "sha256": "de62e82bc4a24d606e300c79d560f29674c6e5e176e990f3899bb04adc640686"
     },
     "public/review_panels.json": {
       "rows": null,
-      "sha256": "f3b531f6cc7daffb288a93bf2c5869471aee8e2cf01a2ebf91c3063dbd781554"
+      "sha256": "f664a55bde665473848223508c2b26ad3b5d2312ffd8b8afc980d7799c3ae659"
     },
     "public/rights_matrix.json": {
       "rows": null,
@@ -2171,27 +4475,27 @@
     },
     "public/site-pages.json": {
       "rows": null,
-      "sha256": "3dd942c03d361ac828623993f12651404ddd17df0c6614e299d8dd134fe69bd9"
+      "sha256": "7bb4a9624b8aab85a46b97b2c649b73fcf9b2f65f3de373fcb6177dd5f785bc8"
     },
     "public/sku_evidence.csv": {
       "rows": 13330,
-      "sha256": "1b97d6968ed9414f2064e666b6477e301b6d0b8957bd691a9ed4103dab0796d3"
+      "sha256": "acf684e0c5c1dfe4a7e6afd500044b9fac4ba2198cc474d220f7f720de91c973"
     },
     "public/sku_evidence.json": {
       "rows": null,
-      "sha256": "db918ff66535f06b72a64adb46ae1a01d1eb99754957c2a6d9861ee7e746cb1a"
+      "sha256": "8ac8e8e64c8323c5be84284edbd631aacd4ff5d9e9606deb922f52baab76d121"
     },
     "public/synonyms.csv": {
       "rows": 9224,
-      "sha256": "ec095e43f0d6edbd4219fbfc23c5d21e88d7280225d13b6030baf5fc98fc302a"
+      "sha256": "25c4172ce06e643d25f2ef78ecfe7b6bb5ed1e1fcad8310112d20475a96d12ed"
     },
     "public/synonyms.json": {
       "rows": null,
-      "sha256": "75c2d16c5a14f5df893a01ea9f06413f6950fb102712f83222bb29ebf772b969"
+      "sha256": "1a1dfe75d1806febe9987de640c581160d434538e703d01fb37dad3721254e11"
     },
     "review_panels.csv": {
       "rows": 54,
-      "sha256": "09ff918604fb6f1e33cb739837dac50cc4bbc4eb905c2fabc1d07de7dbc678c8"
+      "sha256": "de62e82bc4a24d606e300c79d560f29674c6e5e176e990f3899bb04adc640686"
     },
     "rights_matrix.json": {
       "rows": null,
@@ -2199,24 +4503,24 @@
     },
     "site-pages.json": {
       "rows": null,
-      "sha256": "34a15c7b791b4432a07ea5efa893021d61e319a87175f45dd24b8b33f220b1c3"
+      "sha256": "960698c9c41bda31d823fb98b5d20939de97dbd6ffd768a527aaf488f0e141a6"
     },
     "sku_evidence.csv": {
       "rows": 13330,
-      "sha256": "1b97d6968ed9414f2064e666b6477e301b6d0b8957bd691a9ed4103dab0796d3"
+      "sha256": "acf684e0c5c1dfe4a7e6afd500044b9fac4ba2198cc474d220f7f720de91c973"
     },
     "synonyms.csv": {
       "rows": 9224,
-      "sha256": "6be975b53012493f779b5e8650471888b66354f0cfb27635a6e4dc079cc842ec"
+      "sha256": "3cbe66c9471a362448e4e7191a8f18e72a4be94cf5bd855172309d4db8d8a9e5"
     },
     "w0-joint-table.md": {
       "rows": null,
-      "sha256": "7b16caaf4edc9add67c71f3bea81102eaab7d45e44038814d04617fab9e46880"
+      "sha256": "81ef7e0032eef0bd31b0cfcbac9a47bded834c015eb9f2fdda098eeddee77df6"
     }
   },
   "generated_at": "2026-09-20T00:00:00Z",
-  "git_commit": "88a54340a88a49240a2b1b2adaaf79b9b760f12d",
-  "git_commit_timestamp": "2026-09-20T20:24:33+01:00",
+  "git_commit": "344352c5df0b9b9a3cbd5878865ed96826841864",
+  "git_commit_timestamp": "2026-09-20T22:28:52+01:00",
   "mc_seed": 790907,
   "page_count": 3161,
   "page_counts": {
@@ -15565,7 +17869,7 @@
     "data/snapshots/dsld/9970.json": "af455bf658b13e7e40fd28caf3a7a96f275ad904cb6027132e1b52460027064e"
   },
   "source_hashes": {
-    "bin/build-dataset.py": "1326ed2be8a1246e4dc771287456828b00f9333a720342a1f75f2770f346016e",
+    "bin/build-dataset.py": "66883025274072929ae9b6b53933c4a3373bd86436da1f79169b2511da61e502",
     "bin/gis.py": "ec2e320db5d57856b2b3b1a287115fc6a04b88b0f4051cc9d6bdc4cc32468bdf",
     "bin/reviews-pilot.py": "8a1ba174defcd194d3c3d78d4ee772779cb78e93e90b870d510259fa5d1ccbd2",
     "bin/strain-normalize.py": "bd7ef30a1dbca6b436ff2de7ae092ab35d7189b7f24c364c1f310eb4c0208210",
@@ -15606,7 +17910,7 @@
     "data/seed/pubmed-canary.json": "dcda3eaff66f89a0109719be232e43e772dfdc313c3b1e73caf512ad57094f3a",
     "data/seed/tests-v1.json": "cf813343c8c6f0d74f8e392544bb1f5fc5de4722e6fb6c8df50a615f783af9bf"
   },
-  "source_sha256": "cc6fe0a27599b49eaf19465396d34f38e3d88b943d80c294c41431f2bb3ae686",
+  "source_sha256": "9bd63ea1f2bb48e19fc97fc973760f9c3a560b1dac21e2fd11c9560e6b24e06f",
   "timestamp": "2026-09-20T00:00:00Z",
   "timestamp_pending": true
 }

@@ -1,6 +1,6 @@
 {
   "cohort_id": "probiotic_sku",
-  "cohort_manifest_sha256": "e6ee8b97efa0c5b62c61b77c8762ec255c4bca863ab9d798db083dfd8d620901",
+  "cohort_manifest_sha256": "49b29e6a3850b19f1a05e92070ce91be7510e7a96a93683b830f80f2812ea792",
   "eligibility_rule": "observed detailed DSLD formulation with at least one organism row; packaging deduplicated by sku_id",
   "formula_version": "gis_v1",
   "formulation_n": 3279,
@@ -3288,6 +3288,6 @@
     "formulation:9629"
   ],
   "sku_n": 12127,
-  "source_sha256": "cc6fe0a27599b49eaf19465396d34f38e3d88b943d80c294c41431f2bb3ae686",
+  "source_sha256": "9bd63ea1f2bb48e19fc97fc973760f9c3a560b1dac21e2fd11c9560e6b24e06f",
   "tie_policy": "competition_rank_then_entity_id"
 }

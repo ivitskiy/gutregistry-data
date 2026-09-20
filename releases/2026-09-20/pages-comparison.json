@@ -4,7 +4,7 @@
   "page_type": "comparison",
   "pages": [
     {
-      "claims": 4,
+      "claims": 3,
       "cohort_wave": "",
       "downloads": "/downloads/vs--psyllium-vs-guar.json",
       "eligibility": null,
@@ -144,7 +144,7 @@
       "route": "/vs/akkermansia-muciniphila-vs-pendulum-akkermansia/"
     },
     {
-      "claims": 4,
+      "claims": 3,
       "cohort_wave": "",
       "downloads": "/downloads/vs--inulin-vs-guar.json",
       "eligibility": null,
@@ -158,7 +158,7 @@
       "route": "/vs/inulin-vs-guar/"
     },
     {
-      "claims": 4,
+      "claims": 3,
       "cohort_wave": "",
       "downloads": "/downloads/vs--acacia-vs-psyllium.json",
       "eligibility": null,
@@ -172,7 +172,7 @@
       "route": "/vs/acacia-vs-psyllium/"
     },
     {
-      "claims": 4,
+      "claims": 3,
       "cohort_wave": "",
       "downloads": "/downloads/vs--guar-vs-benefiber.json",
       "eligibility": null,
@@ -186,7 +186,7 @@
       "route": "/vs/guar-vs-benefiber/"
     },
     {
-      "claims": 4,
+      "claims": 3,
       "cohort_wave": "",
       "downloads": "/downloads/vs--resistant-starch-vs-psyllium.json",
       "eligibility": null,
@@ -200,7 +200,7 @@
       "route": "/vs/resistant-starch-vs-psyllium/"
     },
     {
-      "claims": 4,
+      "claims": 3,
       "cohort_wave": "",
       "downloads": "/downloads/vs--tributyrin-vs-butyrate.json",
       "eligibility": null,
@@ -410,7 +410,7 @@
       "route": "/vs/metamucil-vs-psyllium/"
     },
     {
-      "claims": 4,
+      "claims": 3,
       "cohort_wave": "",
       "downloads": "/downloads/vs--l-glutamine-vs-guar.json",
       "eligibility": null,
@@ -438,5 +438,5 @@
       "route": "/vs/bifidobacterium-animalis-subsp-lactis-hn019-vs-bifidobacterium-animalis-subsp-lactis-bl-04/"
     }
   ],
-  "source_sha256": "cc6fe0a27599b49eaf19465396d34f38e3d88b943d80c294c41431f2bb3ae686"
+  "source_sha256": "9bd63ea1f2bb48e19fc97fc973760f9c3a560b1dac21e2fd11c9560e6b24e06f"
 }
