@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-09-20T00:00:00Z",
+  "note": "page summary; nested label and claim detail lives in the release tables and per-page downloads",
+  "page_type": "editorial",
+  "pages": [
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/methodology.json",
+      "eligibility": null,
+      "entity_id": "methodology:methodology",
+      "label_versions": 0,
+      "name": "Methodology",
+      "organisms": 0,
+      "page_type": "editorial",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/methodology/"
+    },
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/methodology--gis.json",
+      "eligibility": null,
+      "entity_id": "methodology:gis-sensitivity-method",
+      "label_versions": 0,
+      "name": "GIS sensitivity method",
+      "organisms": 0,
+      "page_type": "editorial",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/methodology/gis/"
+    },
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/methodology--identity.json",
+      "eligibility": null,
+      "entity_id": "methodology:identity-and-alias-method",
+      "label_versions": 0,
+      "name": "Identity and alias method",
+      "organisms": 0,
+      "page_type": "editorial",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/methodology/identity/"
+    },
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/data.json",
+      "eligibility": null,
+      "entity_id": "methodology:data-release",
+      "label_versions": 0,
+      "name": "Data release",
+      "organisms": 0,
+      "page_type": "editorial",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/data/"
+    },
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/changes.json",
+      "eligibility": null,
+      "entity_id": "methodology:label-snapshot-changes",
+      "label_versions": 0,
+      "name": "Label snapshot changes",
+      "organisms": 0,
+      "page_type": "editorial",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/changes/"
+    },
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/corrections.json",
+      "eligibility": null,
+      "entity_id": "methodology:corrections-ledger",
+      "label_versions": 0,
+      "name": "Corrections ledger",
+      "organisms": 0,
+      "page_type": "editorial",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/corrections/"
+    }
+  ],
+  "source_sha256": "cc6fe0a27599b49eaf19465396d34f38e3d88b943d80c294c41431f2bb3ae686"
+}

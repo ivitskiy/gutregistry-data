@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-09-20T00:00:00Z",
+  "note": "page summary; nested label and claim detail lives in the release tables and per-page downloads",
+  "page_type": "tool",
+  "pages": [
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/check.json",
+      "eligibility": null,
+      "entity_id": "tool:check ",
+      "label_versions": 0,
+      "name": "DSLD product check",
+      "organisms": 0,
+      "page_type": "tool",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/check/"
+    },
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/calc.json",
+      "eligibility": null,
+      "entity_id": "tool:calc ",
+      "label_versions": 0,
+      "name": "Unit value calculator",
+      "organisms": 0,
+      "page_type": "tool",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/calc/"
+    },
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/which-test.json",
+      "eligibility": null,
+      "entity_id": "tool:which-test ",
+      "label_versions": 0,
+      "name": "Test decision tree",
+      "organisms": 0,
+      "page_type": "tool",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/which-test/"
+    }
+  ],
+  "source_sha256": "cc6fe0a27599b49eaf19465396d34f38e3d88b943d80c294c41431f2bb3ae686"
+}

@@ -1,0 +1,649 @@
+{
+  "generated_at": "2026-09-20T00:00:00Z",
+  "note": "page registry split by template; slices carry page summaries, detail lives in the tables and per-page downloads",
+  "page_eligibility": {
+    "brand_page_rule": {
+      "cap": 16,
+      "expansion": {
+        "cap": 500,
+        "enabled": true,
+        "minimum_page_skus": 3
+      },
+      "minimum_eligible_skus": 3,
+      "ordering": [
+        "exact_comparison_seed_brand",
+        "brand_demand",
+        "eligible_sku_count",
+        "brand_id"
+      ]
+    },
+    "comparison_page_rule": {
+      "allowed_route_prefixes": [
+        "/s/",
+        "/p/",
+        "/b/",
+        "/t/",
+        "/d/"
+      ],
+      "entity_aliases": {
+        "ambiguity": "exact canonical name first; otherwise require one target; never fuzzy-resolve",
+        "closest_candidates": 5,
+        "normalization": "casefold, Unicode decomposition, remove punctuation and whitespace",
+        "product_dosage_form_suffix_pattern": "\\s+(?:capsules?|tablets?)\\s*$",
+        "sources": [
+          "canonical names",
+          "route slugs",
+          "printed names",
+          "strain codes",
+          "synonyms",
+          "product names",
+          "brand names",
+          "normative substance aliases",
+          "product name with terminal dosage form removed"
+        ]
+      },
+      "prioritize_observed_seed_sides": true,
+      "unresolved_side": "skip_with_log"
+    },
+    "display_name_hygiene": {
+      "duplicate_token_pattern": "-?\\b([A-Za-z]+)(?:[\\s-]+\\1\\b)+",
+      "new_pages_only": true,
+      "preserve_printed_names": true,
+      "strip_trailing_pattern": "[\\s-]+$"
+    },
+    "distinct_data_rule": {
+      "baseline_exempt": true,
+      "ranking": [
+        "label_count descending",
+        "entity_id ascending"
+      ],
+      "same_template": "entity type",
+      "sets": [
+        "on_market_sku_ids",
+        "pmid_ids"
+      ]
+    },
+    "entity_name_merges": {
+      "fiber:arabinogalactan": [
+        "fiber:arabinogalactan",
+        "fiber:arabinogalactans"
+      ],
+      "fiber:flaxseed-fiber": [
+        "fiber:flaxseed-fiber",
+        "fiber:flax-fiber"
+      ],
+      "fiber:isomaltooligosaccharide": [
+        "fiber:isomaltooligosaccharide",
+        "fiber:isomaltooligosaccharides",
+        "fiber:isomalto-oligosaccharide"
+      ],
+      "fiber:sugar-cane-fiber": [
+        "fiber:sugar-cane-fiber",
+        "fiber:sugarcance-fiber"
+      ]
+    },
+    "entity_page_rank": {
+      "always_include": [
+        "strain:lacticaseibacillus-rhamnosus-gg",
+        "strain:saccharomyces-boulardii-cncm-i-745"
+      ],
+      "species_required_when_observed": [
+        "species:saccharomyces-boulardii",
+        "species:bacillus-coagulans",
+        "species:akkermansia-muciniphila",
+        "species:lactobacillus-acidophilus",
+        "species:bifidobacterium-longum",
+        "species:streptococcus-thermophilus"
+      ],
+      "type_order": [
+        [
+          "strain"
+        ],
+        [
+          "species"
+        ],
+        [
+          "fiber",
+          "gut_substance"
+        ]
+      ]
+    },
+    "entity_page_types": [
+      "strain",
+      "species",
+      "fiber",
+      "gut_substance"
+    ],
+    "entity_thresholds": {
+      "fiber": {
+        "metric": "on_market_label_count",
+        "minimum": 3,
+        "name_rule": "fiber_name_rule"
+      },
+      "gut_substance": {
+        "allowlist_only": true,
+        "metric": "on_market_label_count",
+        "minimum": 1
+      },
+      "species": {
+        "metric": "on_market_label_count",
+        "minimum": 3,
+        "with_v2_rct_minimum": 1
+      },
+      "strain": {
+        "metric": "on_market_label_count",
+        "minimum": 3,
+        "with_v2_rct_minimum": 1
+      }
+    },
+    "fiber_category": "fiber",
+    "fiber_name_rule": {
+      "exclude": "blend|proprietary|unspecified|tbd|maltodextrin|glucose polymer",
+      "include": "fiber|bran|gum|starch|oligosaccharide|dextrin|glucan|inulin|pectin|psyllium|mannan|arabinogalactan|polydextrose|cyclodextrin"
+    },
+    "go_links_pinned_slugs": [
+      "alfasigma-usa",
+      "align",
+      "benefiber",
+      "biocodex",
+      "biohm-health",
+      "codeage",
+      "culturelle",
+      "culturelle-baby",
+      "diagnostic-solutions-laboratory",
+      "foodmarble",
+      "garden-of-life",
+      "garden-of-life-dr-formulated",
+      "garden-of-life-dr-formulated-probiotics",
+      "gemelli-biotech",
+      "gundry-md",
+      "hyperbiotics",
+      "jarrow-formulas",
+      "just-thrive",
+      "kohler",
+      "metamucil",
+      "nature-s-way",
+      "ombre",
+      "pendulum-akkermansia",
+      "physician-s-choice",
+      "renew-life",
+      "ritual",
+      "seed-ds-01",
+      "supersmart",
+      "thorne",
+      "tiny-health",
+      "vibrant-wellness",
+      "viome-life-sciences",
+      "visbiome",
+      "withings",
+      "zoe"
+    ],
+    "gut_substance_patterns": [
+      {
+        "aliases": [
+          "psyllium",
+          "psyllium husk",
+          "blond psyllium"
+        ],
+        "canonical_type": "fiber",
+        "name": "psyllium",
+        "pattern": "\\bpsyllium\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "guar",
+          "PHGG",
+          "partially hydrolyzed guar gum",
+          "guar gum",
+          "Sunfiber"
+        ],
+        "canonical_type": "fiber",
+        "name": "guar",
+        "pattern": "\\b(?:guar|PHGG|sunfiber)\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "inulin",
+          "FOS",
+          "fructo-oligosaccharides"
+        ],
+        "canonical_type": "fiber",
+        "name": "inulin",
+        "pattern": "\\b(?:inulin|FOS|chicory|fructo[- ]?oligosaccharides?)\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "acacia",
+          "acacia fiber",
+          "gum arabic"
+        ],
+        "canonical_type": "fiber",
+        "name": "acacia",
+        "pattern": "\\b(?:acacia|gum arabic)\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "resistant starch"
+        ],
+        "canonical_type": "fiber",
+        "name": "resistant starch",
+        "pattern": "\\bresistant\\s+starch\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "oat bran"
+        ],
+        "canonical_type": "fiber",
+        "name": "oat bran",
+        "pattern": "\\boat\\s+bran\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "wheat bran"
+        ],
+        "canonical_type": "fiber",
+        "name": "wheat bran",
+        "pattern": "\\bwheat\\s+bran\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "beta-glucan"
+        ],
+        "canonical_type": "fiber",
+        "name": "beta-glucan",
+        "pattern": "\\b(?:beta|β)[- ]?glucans?\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "glucomannan"
+        ],
+        "canonical_type": "fiber",
+        "name": "glucomannan",
+        "pattern": "\\bglucomannan\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "pectin"
+        ],
+        "canonical_type": "fiber",
+        "name": "pectin",
+        "pattern": "\\bpectin\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "tributyrin"
+        ],
+        "canonical_type": "gut_substance",
+        "name": "tributyrin",
+        "pattern": "\\btributyrin\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "butyrate"
+        ],
+        "canonical_type": "gut_substance",
+        "name": "butyrate",
+        "pattern": "\\bbutyrate\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "colostrum",
+          "bovine colostrum"
+        ],
+        "canonical_type": "gut_substance",
+        "name": "colostrum",
+        "pattern": "\\bcolostrum\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "postbiotic",
+          "heat-killed",
+          "postbiotics"
+        ],
+        "canonical_type": "gut_substance",
+        "name": "postbiotic",
+        "pattern": "\\b(?:postbiotics?|heat[- ]killed|paraprobiotics?)\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "HMO",
+          "2'-FL",
+          "2-fucosyllactose",
+          "human milk oligosaccharides"
+        ],
+        "canonical_type": "gut_substance",
+        "name": "HMO",
+        "pattern": "\\b(?:2\\s*['’′]?[- ]?FL|HMOs?|2\\s*['’′]?[- ]?fucosyllactose|human milk oligosaccharides?)\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "L-glutamine"
+        ],
+        "canonical_type": "gut_substance",
+        "name": "L-glutamine",
+        "pattern": "\\bL[- ]glutamine\\b",
+        "required_when_observed": true
+      },
+      {
+        "aliases": [
+          "zinc carnosine"
+        ],
+        "canonical_type": "gut_substance",
+        "name": "zinc carnosine",
+        "pattern": "\\bzinc[- ](?:L[- ])?carnosine\\b",
+        "required_when_observed": false
+      },
+      {
+        "aliases": [
+          "slippery elm"
+        ],
+        "canonical_type": "gut_substance",
+        "name": "slippery elm",
+        "pattern": "\\bslippery\\s+elm\\b",
+        "required_when_observed": false
+      },
+      {
+        "aliases": [
+          "marshmallow root"
+        ],
+        "canonical_type": "gut_substance",
+        "name": "marshmallow root",
+        "pattern": "\\bmarshmallow\\s+root\\b",
+        "required_when_observed": false
+      },
+      {
+        "aliases": [
+          "deglycyrrhizinated licorice"
+        ],
+        "canonical_type": "gut_substance",
+        "name": "deglycyrrhizinated licorice",
+        "pattern": "\\b(?:deglycyrrhizinated\\s+licorice|DGL)\\b",
+        "required_when_observed": false
+      },
+      {
+        "aliases": [
+          "digestive enzymes"
+        ],
+        "canonical_type": "gut_substance",
+        "class_page_only": true,
+        "name": "digestive enzymes",
+        "pattern": "\\bdigestive\\s+enzymes?\\b",
+        "required_when_observed": false,
+        "slug": "digestive-enzymes"
+      },
+      {
+        "aliases": [
+          "wheat dextrin"
+        ],
+        "canonical_type": "fiber",
+        "name": "wheat dextrin",
+        "pattern": "\\bwheat\\s+dextrin\\b",
+        "required_when_observed": false
+      }
+    ],
+    "ineligible_ingredient_pattern": "\\b(cellulose|hypromellose|xanthan|carrageenan)\\b|^(?:total |dietary |soluble |insoluble )?(?:carbohydrates?|fib(?:er|re))(?:\\s*\\((?:unspecified|not specified)\\))?$",
+    "max_entity_pages": 1500,
+    "organism_categories": [
+      "bacteria",
+      "yeast"
+    ],
+    "organism_genera": [
+      "Lactobacillus",
+      "Lacticaseibacillus",
+      "Lactiplantibacillus",
+      "Ligilactobacillus",
+      "Limosilactobacillus",
+      "Bifidobacterium",
+      "Bacillus",
+      "Saccharomyces",
+      "Streptococcus",
+      "Lactococcus",
+      "Pediococcus",
+      "Enterococcus",
+      "Akkermansia",
+      "Clostridium",
+      "Propionibacterium",
+      "Leuconostoc",
+      "Heyndrickxia",
+      "Weizmannia",
+      "Levilactobacillus",
+      "Latilactobacillus",
+      "Lentilactobacillus",
+      "Fructilactobacillus",
+      "Loigolactobacillus",
+      "Companilactobacillus"
+    ],
+    "product_distinct_rule": {
+      "keep": [
+        "observed_version_count",
+        "has_price",
+        "entity_id"
+      ],
+      "key": [
+        "brand_id",
+        "organism_entity_ids",
+        "quantity_signature"
+      ],
+      "note": "two SKUs of one brand with the same organisms and the same printed quantities are one page; the others are listed on it"
+    },
+    "product_page_rule": {
+      "active_source_policy": "detailed ingredientRows including nestedRows; search allIngredients category fallback when no detailed label exists",
+      "always_include_observed": [
+        "sku:florastor"
+      ],
+      "cap": 47,
+      "class_only_qualifies_product": false,
+      "excluded_name_pattern": "cbd|red[s]? berry|polyphenol|collagen|multivitamin only",
+      "expansion": {
+        "cap": 5000,
+        "enabled": true,
+        "minimum_observation_kind": "detailed",
+        "ordering": [
+          "has_price",
+          "named_strain_rows",
+          "organism_rows",
+          "observed_version_count",
+          "entity_id"
+        ],
+        "require_on_market": true,
+        "require_recognised_organism": true
+      },
+      "minimum_active_gut_ingredients": 1,
+      "minimum_organism_rows": 1,
+      "ordering": [
+        "resolved_comparison_seed",
+        "brand_demand",
+        "observed_version_count",
+        "entity_id"
+      ],
+      "organism_overrides_name_exclusion": true,
+      "qualified_canaries": [
+        {
+          "name": "Seed DS-01",
+          "slug": "seed-ds-01"
+        },
+        {
+          "name": "Pendulum Akkermansia",
+          "slug": "pendulum-akkermansia"
+        },
+        {
+          "name": "Visbiome",
+          "slug": "visbiome"
+        }
+      ]
+    },
+    "species_identity_merge": {
+      "canonical_order": "strain_identity_merge.canonical_order",
+      "epithet_pattern": "^[A-Za-z]+",
+      "genus_normalization": "strain_identity_merge.genus_normalization",
+      "species_synonyms": false
+    },
+    "strain_identity_merge": {
+      "canonical_order": [
+        "baseline route first",
+        "on_market_label_count descending",
+        "entity_id ascending"
+      ],
+      "designation_remove_pattern": "[^a-z0-9]",
+      "evidence_selection": "canonical valid successful v2, otherwise highest valid successful member rct_count then entity_id; never sum; retain canonical fallback when no member has valid v2",
+      "genus_normalization": {
+        "Companilactobacillus": "Lactobacillus",
+        "Fructilactobacillus": "Lactobacillus",
+        "Heyndrickxia": "Bacillus",
+        "Lacticaseibacillus": "Lactobacillus",
+        "Lactiplantibacillus": "Lactobacillus",
+        "Latilactobacillus": "Lactobacillus",
+        "Lentilactobacillus": "Lactobacillus",
+        "Levilactobacillus": "Lactobacillus",
+        "Ligilactobacillus": "Lactobacillus",
+        "Limosilactobacillus": "Lactobacillus",
+        "Loigolactobacillus": "Lactobacillus",
+        "Weizmannia": "Bacillus"
+      },
+      "key": [
+        "normalized_genus",
+        "normalized_species",
+        "alphanumeric_lowercase_designation"
+      ],
+      "multiple_baseline_routes": "retain each baseline route with the union of observations and reciprocal links; fold new members into the first baseline entity_id",
+      "observations": "union label versions and SKUs; retain all member organism rows grouped by label_version_id",
+      "species_normalization": {
+        "Bifidobacterium": {
+          "animalis": "animalis",
+          "animalis subsp. lactis": "animalis",
+          "lactis": "animalis"
+        }
+      },
+      "unparsed_identity": "keep distinct; never infer missing species or designation"
+    },
+    "taxonomy_gate": {
+      "baseline_exempt": true,
+      "field": "taxon_in_ncbi",
+      "reject_value": false,
+      "unknown_eligible": true
+    },
+    "wave_id": "2026-09-20-w2"
+  },
+  "presentation": {
+    "field_labels": {
+      "aggregate": "earlier aggregate source",
+      "at_manufacture": "at manufacture",
+      "canary": "validated reference queries",
+      "coavailable": "available at the same time",
+      "confirmed_successor": "confirmed successor",
+      "no_verified_match": "No verified price match is available.",
+      "none": "no source",
+      "not_disclosed": "not disclosed",
+      "observed_before": "observed earlier",
+      "possible_successor": "possible successor",
+      "quantities_unavailable_in_light_snapshot": "Quantities are unavailable in this brief label snapshot.",
+      "same_product": "same product",
+      "through_expiry": "through expiry",
+      "unstated": "not stated",
+      "v2": "current evidence ledger"
+    },
+    "matched_records_limit": 10,
+    "matched_records_note": "Matched records include trials of multi-ingredient products; this is not a count of trials of this entity alone.",
+    "percentage_decimals": 1,
+    "rank_tie": "tied with {ties} {unit}",
+    "retracted_count": "{count} records (retracted records excluded; {retracted} retracted records match the query separately)",
+    "score_decimals": 2,
+    "sibling_context": "This species has {tracked} tracked designations; this one appears on {labels} labels (median {median}).",
+    "sibling_context_basis": "Distinct observed strain identity keys within the normalized strain genus/species, including identities below page thresholds; label-version counts include observed off-market versions.",
+    "statuses": {
+      "at_manufacture": "Potency is stated at manufacture.",
+      "deposit_or_unii": "A deposit or other confirmed identifier is available.",
+      "direction not extracted": "The direction of the study results has not been extracted.",
+      "error": "Query failed; count undefined.",
+      "method_no_query": "No query was run under the current method.",
+      "no_data": "No detailed data are available for scoring.",
+      "not_a_measurement_product": "Not a measurement product, so this axis does not apply.",
+      "not_queried": "Not yet queried in this release.",
+      "ok": "Query completed.",
+      "repeatability_and_interlab_not_defined": "Repeatability and agreement between laboratories have not been established in the available data.",
+      "scored": "Scored from the available data.",
+      "scored_with_unmatchable_E": "Scored using the available matching evidence.",
+      "species_or_t4": "Only the species or an unresolved identity is available.",
+      "through_expiry": "Potency is stated through expiry.",
+      "undefined": "Not available in this release.",
+      "unique_commercial_code": "A commercial strain code is printed.",
+      "unscored": "There is not enough information to score this axis.",
+      "unstated": "The potency basis is not stated."
+    }
+  },
+  "skipped_comparisons": [],
+  "slices": {
+    "brand": {
+      "bytes": 105104,
+      "file": "pages-brand.json",
+      "pages": 263
+    },
+    "commercial_index": {
+      "bytes": 1016,
+      "file": "pages-commercial-index.json",
+      "pages": 2
+    },
+    "comparison": {
+      "bytes": 14903,
+      "file": "pages-comparison.json",
+      "pages": 31
+    },
+    "editorial": {
+      "bytes": 2641,
+      "file": "pages-editorial.json",
+      "pages": 6
+    },
+    "entity": {
+      "bytes": 245181,
+      "file": "pages-entity.json",
+      "pages": 429
+    },
+    "entity_index": {
+      "bytes": 1377,
+      "file": "pages-entity-index.json",
+      "pages": 3
+    },
+    "hub": {
+      "bytes": 618,
+      "file": "pages-hub.json",
+      "pages": 1
+    },
+    "measurement": {
+      "bytes": 4439,
+      "file": "pages-measurement.json",
+      "pages": 11
+    },
+    "product": {
+      "bytes": 1571908,
+      "file": "pages-product.json",
+      "pages": 2400
+    },
+    "report": {
+      "bytes": 5430,
+      "file": "pages-report.json",
+      "pages": 12
+    },
+    "tool": {
+      "bytes": 1360,
+      "file": "pages-tool.json",
+      "pages": 3
+    }
+  },
+  "source_sha256": "cc6fe0a27599b49eaf19465396d34f38e3d88b943d80c294c41431f2bb3ae686",
+  "total_pages": 3161
+}

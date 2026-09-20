@@ -1,0 +1,77 @@
+{
+  "derived_duplicate_exclusion_rule": "Outputs derived solely from another listed output are not counted as separate measurands",
+  "entities": [
+    {
+      "cv": null,
+      "entity_id": "test:viome-gut-intelligence",
+      "icc": null,
+      "raw_measurands": [
+        "microbial activity scores",
+        "food recommendations",
+        "supplement recommendations"
+      ]
+    },
+    {
+      "cv": null,
+      "entity_id": "test:gi-map",
+      "icc": null,
+      "raw_measurands": []
+    },
+    {
+      "cv": null,
+      "entity_id": "test:gut-zoomer",
+      "icc": null,
+      "raw_measurands": []
+    },
+    {
+      "cv": null,
+      "entity_id": "test:tiny-health",
+      "icc": null,
+      "raw_measurands": []
+    },
+    {
+      "cv": null,
+      "entity_id": "test:ombre",
+      "icc": null,
+      "raw_measurands": []
+    },
+    {
+      "cv": null,
+      "entity_id": "test:biohm",
+      "icc": null,
+      "raw_measurands": []
+    },
+    {
+      "cv": null,
+      "entity_id": "test:zoe-test",
+      "icc": null,
+      "raw_measurands": []
+    },
+    {
+      "cv": null,
+      "entity_id": "test:trio-smart",
+      "icc": null,
+      "raw_measurands": []
+    },
+    {
+      "cv": null,
+      "entity_id": "device:foodmarble-aire-2",
+      "icc": null,
+      "raw_measurands": []
+    },
+    {
+      "cv": null,
+      "entity_id": "device:withings-u-scan",
+      "icc": null,
+      "raw_measurands": []
+    },
+    {
+      "cv": null,
+      "entity_id": "device:kohler-dekoda",
+      "icc": null,
+      "raw_measurands": []
+    }
+  ],
+  "generated_at": "2026-09-20T00:00:00Z",
+  "source_sha256": "cc6fe0a27599b49eaf19465396d34f38e3d88b943d80c294c41431f2bb3ae686"
+}

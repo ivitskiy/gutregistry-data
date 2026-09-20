@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-09-20T00:00:00Z",
+  "note": "page summary; nested label and claim detail lives in the release tables and per-page downloads",
+  "page_type": "commercial_index",
+  "pages": [
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/products.json",
+      "eligibility": null,
+      "entity_id": "index:products",
+      "label_versions": 0,
+      "name": "Products",
+      "organisms": 0,
+      "page_type": "commercial_index",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/products/"
+    },
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/brands.json",
+      "eligibility": null,
+      "entity_id": "index:brands",
+      "label_versions": 0,
+      "name": "Brands",
+      "organisms": 0,
+      "page_type": "commercial_index",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/brands/"
+    }
+  ],
+  "source_sha256": "cc6fe0a27599b49eaf19465396d34f38e3d88b943d80c294c41431f2bb3ae686"
+}

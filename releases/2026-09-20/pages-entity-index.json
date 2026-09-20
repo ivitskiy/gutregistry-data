@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-09-20T00:00:00Z",
+  "note": "page summary; nested label and claim detail lives in the release tables and per-page downloads",
+  "page_type": "entity_index",
+  "pages": [
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/strains.json",
+      "eligibility": null,
+      "entity_id": "index:strains",
+      "label_versions": 0,
+      "name": "Strains",
+      "organisms": 0,
+      "page_type": "entity_index",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/strains/"
+    },
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/species.json",
+      "eligibility": null,
+      "entity_id": "index:species",
+      "label_versions": 0,
+      "name": "Species",
+      "organisms": 0,
+      "page_type": "entity_index",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/species/"
+    },
+    {
+      "claims": 3,
+      "cohort_wave": "",
+      "downloads": "/downloads/fibers.json",
+      "eligibility": null,
+      "entity_id": "index:fibers",
+      "label_versions": 0,
+      "name": "Fibers and gut substances",
+      "organisms": 0,
+      "page_type": "entity_index",
+      "primary_n": null,
+      "release": "2026-09-20",
+      "route": "/fibers/"
+    }
+  ],
+  "source_sha256": "cc6fe0a27599b49eaf19465396d34f38e3d88b943d80c294c41431f2bb3ae686"
+}
